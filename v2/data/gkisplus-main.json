@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6866,
-        "last-update": 1795890838,
-        "last-updated-item": "yt",
+        "update-count": 6867,
+        "last-update": 1795903861,
+        "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -7399,6 +7399,34 @@
                 "pic": "Nathanael",
                 "status": "w",
                 "note": "-"
+            },
+            {
+                "name": "Latihan Tenor & Bas PS GKI",
+                "time": "17:30",
+                "time-to": "18:30",
+                "timezone": "WIB",
+                "date": "2026-12-03",
+                "weekday": "thu",
+                "type": "proposal",
+                "place": "Ruang Kapernaum",
+                "representative": "Komisi Musik dan Liturgi",
+                "pic": "Anti",
+                "status": "w",
+                "note": ""
+            },
+            {
+                "name": "Latihan sectional Alto PS GKI",
+                "time": "18:00",
+                "time-to": "19:00",
+                "timezone": "WIB",
+                "date": "2026-11-30",
+                "weekday": "mon",
+                "type": "proposal",
+                "place": "Ruang Betlehem",
+                "representative": "Komisi Musik dan Liturgi",
+                "pic": "Anti",
+                "status": "w",
+                "note": ""
             }
         ],
         "backend": {
