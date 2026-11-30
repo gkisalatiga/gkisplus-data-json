@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6872,
-        "last-update": 1796017742,
+        "update-count": 6873,
+        "last-update": 1796062040,
         "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -6491,6 +6491,34 @@
                 "note": ""
             },
             {
+                "name": "Percakapan Atestasi Masuk ",
+                "time": "09:00",
+                "time-to": "10:00",
+                "timezone": "WIB",
+                "date": "2026-12-02",
+                "weekday": "wed",
+                "type": "proposal",
+                "place": "Ruang Konsistori",
+                "representative": "Majelis Jemaat",
+                "pic": "Pnt. Catur",
+                "status": "y",
+                "note": ""
+            },
+            {
+                "name": "Percakapan Atestasi Masuk",
+                "time": "18:00",
+                "time-to": "19:00",
+                "timezone": "WIB",
+                "date": "2026-12-02",
+                "weekday": "wed",
+                "type": "proposal",
+                "place": "Ruang Betlehem",
+                "representative": "Majelis Jemaat",
+                "pic": "Pnt. Natanael Hardjono",
+                "status": "y",
+                "note": ""
+            },
+            {
                 "name": "Latihan Tenor & Bas PS GKI",
                 "time": "17:30",
                 "time-to": "18:30",
@@ -7371,6 +7399,20 @@
                 "pic": "Kel. Pnt. Sriono Sudarso",
                 "status": "y",
                 "note": "-"
+            },
+            {
+                "name": "Rekaman Video Refleksi Adven Natal",
+                "time": "18:00",
+                "time-to": "22:00",
+                "timezone": "WIB",
+                "date": "2026-12-02",
+                "weekday": "wed",
+                "type": "proposal",
+                "place": "Ruang Kapernaum",
+                "representative": "Panitia",
+                "pic": "Samarthya",
+                "status": "w",
+                "note": ""
             }
         ],
         "backend": {
