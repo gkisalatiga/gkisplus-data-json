@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6874,
-        "last-update": 1796065073,
-        "last-updated-item": "agenda",
+        "update-count": 6875,
+        "last-update": 1796082416,
+        "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -20,6 +20,20 @@
         "yt": [
             {
                 "content": [
+                    {
+                        "title": "SaRen Pagi | 1 Des 2026 | Imanuel, Allah yg Hadir bukan yg Menjauh",
+                        "date": "2026-11-30",
+                        "desc": "Dibawakan oleh Pnt. Henri Kristanto",
+                        "link": "https://www.youtube.com/watch?v=q3ijxgIu6uI",
+                        "thumbnail": "https://i.ytimg.com/vi/q3ijxgIu6uI/hqdefault.jpg"
+                    },
+                    {
+                        "title": "SaRen Pagi | 30 Nov 2026 | Hati Allah",
+                        "date": "2026-11-30",
+                        "desc": "Dibawakan oleh Pdt. Yefta Setiawan Krisgunadi",
+                        "link": "https://www.youtube.com/watch?v=GL9YXCYEncc",
+                        "thumbnail": "https://i.ytimg.com/vi/GL9YXCYEncc/hqdefault.jpg"
+                    },
                     {
                         "title": "SaRen Pagi | 28 Nov 2026 | Allah Peduli, Kasih-Nya Tidak Pernah Berhenti",
                         "date": "2026-11-27",
@@ -215,20 +229,6 @@
                         "desc": "Dibawakan oleh Ibu Rastri Mahardika",
                         "link": "https://www.youtube.com/watch?v=EgPWwuMpRR0",
                         "thumbnail": "https://i.ytimg.com/vi/EgPWwuMpRR0/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 15 Okt 2026 | Pujian",
-                        "date": "2026-10-14",
-                        "desc": "Dibawakan oleh Ibu Liana Poedjihastuti",
-                        "link": "https://www.youtube.com/watch?v=f-vgoDlPK3w",
-                        "thumbnail": "https://i.ytimg.com/vi/f-vgoDlPK3w/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 10 Okt 2026 | Hidup Dengan Kesadaran",
-                        "date": "2026-10-07",
-                        "desc": "Dibawakan oleh Pdt. Em. Iman Santoso",
-                        "link": "https://www.youtube.com/watch?v=nxSSyVUdLsc",
-                        "thumbnail": "https://i.ytimg.com/vi/nxSSyVUdLsc/hqdefault.jpg"
                     }
                 ],
                 "last-update": "-",
