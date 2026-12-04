@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6881,
-        "last-update": 1796373922,
+        "update-count": 6882,
+        "last-update": 1796405996,
         "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -7391,6 +7391,34 @@
                 "representative": "Wilayah",
                 "pic": "Kel. Pnt. Sriono Sudarso",
                 "status": "y",
+                "note": "-"
+            },
+            {
+                "name": "Koordinasi MJP & Pembimbing KR",
+                "time": "10:00",
+                "time-to": "00:00",
+                "timezone": "WIB",
+                "date": "2026-12-05",
+                "weekday": "sat",
+                "type": "proposal",
+                "place": "Ruang Konsistori",
+                "representative": "Majelis Jemaat",
+                "pic": "Samuel Martono",
+                "status": "w",
+                "note": "Tidak perlu snack"
+            },
+            {
+                "name": "Latihan Pemusik Petugas Natal KR\u201926",
+                "time": "10:00",
+                "time-to": "12:00",
+                "timezone": "WIB",
+                "date": "2026-12-05",
+                "weekday": "sat",
+                "type": "proposal",
+                "place": "Ruang Studio",
+                "representative": "Komisi Remaja",
+                "pic": "Nareswari",
+                "status": "w",
                 "note": "-"
             }
         ],
