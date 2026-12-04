@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6879,
-        "last-update": 1796310696,
-        "last-updated-item": "agenda",
+        "update-count": 6880,
+        "last-update": 1796351832,
+        "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -20,6 +20,34 @@
         "yt": [
             {
                 "content": [
+                    {
+                        "title": "SaRen Pagi | 4 Des 2026 | Ketika Kawan Menjadi Sumber Luka",
+                        "date": "2026-12-04",
+                        "desc": "Dibawakan oleh Ibu Damara Laksmi Dewi",
+                        "link": "https://www.youtube.com/watch?v=W6eE7qmg38I",
+                        "thumbnail": "https://i.ytimg.com/vi/W6eE7qmg38I/hqdefault.jpg"
+                    },
+                    {
+                        "title": "SaRen Pagi | 3 Des 2026 | Kepedulian Allah dalam Kerapuhan Manusia",
+                        "date": "2026-12-04",
+                        "desc": "Dibawakan oleh Sdri. Ayu Putri Lape",
+                        "link": "https://www.youtube.com/watch?v=XrQzTS5A0AU",
+                        "thumbnail": "https://i.ytimg.com/vi/XrQzTS5A0AU/hqdefault.jpg"
+                    },
+                    {
+                        "title": "SaRen Pagi | 2 Des 2026 | Dari Kepedulian Allah Menuju Kepedulian Kita",
+                        "date": "2026-12-04",
+                        "desc": "Dibawakan oleh Sdri. Alefia Kinanti A",
+                        "link": "https://www.youtube.com/watch?v=Ci3Yx8cbsUg",
+                        "thumbnail": "https://i.ytimg.com/vi/Ci3Yx8cbsUg/hqdefault.jpg"
+                    },
+                    {
+                        "title": "SaRen Pagi | 5 Des 2026 | Chat Yang Tidak Dibalas tetapi Doa Yang Selalu Dijawab",
+                        "date": "2026-12-04",
+                        "desc": "Dibawakan oleh Pdt. Em. Stephanus Liem",
+                        "link": "https://www.youtube.com/watch?v=qvY9J0hjxGQ",
+                        "thumbnail": "https://i.ytimg.com/vi/qvY9J0hjxGQ/hqdefault.jpg"
+                    },
                     {
                         "title": "SaRen Pagi | 1 Des 2026 | Imanuel, Allah yg Hadir bukan yg Menjauh",
                         "date": "2026-11-30",
@@ -201,34 +229,6 @@
                         "desc": "Dibawakan oleh Ibu Enny Kartikaningsih",
                         "link": "https://www.youtube.com/watch?v=zbOYEn4y5BI",
                         "thumbnail": "https://i.ytimg.com/vi/zbOYEn4y5BI/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 23 Okt 2026 | Menjadi Terang Lewat Hal Sederhana",
-                        "date": "2026-10-22",
-                        "desc": "Dibawakan oleh Ibu Alia Katharina",
-                        "link": "https://www.youtube.com/watch?v=mw5OkCaulyE",
-                        "thumbnail": "https://i.ytimg.com/vi/mw5OkCaulyE/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 22 Okt 2026 | Berhenti Sejenak, Datang kepada Tuhan",
-                        "date": "2026-10-21",
-                        "desc": "Dibawakan oleh Ibu R. L. N. K. Retno Triandhini",
-                        "link": "https://www.youtube.com/watch?v=3i-d-10pblk",
-                        "thumbnail": "https://i.ytimg.com/vi/3i-d-10pblk/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 17 Okt 2026 | Menghadirkan Kasih Allah Dalam Keluarga",
-                        "date": "2026-10-16",
-                        "desc": "Dibawakan oleh Ibu Chrisna Sabang",
-                        "link": "https://www.youtube.com/watch?v=ekt95t5tx6I",
-                        "thumbnail": "https://i.ytimg.com/vi/ekt95t5tx6I/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 16 Okt 2026 | Keluarga Yang Disatukan dan Dikuatkan Untuk Melayani",
-                        "date": "2026-10-15",
-                        "desc": "Dibawakan oleh Ibu Rastri Mahardika",
-                        "link": "https://www.youtube.com/watch?v=EgPWwuMpRR0",
-                        "thumbnail": "https://i.ytimg.com/vi/EgPWwuMpRR0/hqdefault.jpg"
                     }
                 ],
                 "last-update": "-",
