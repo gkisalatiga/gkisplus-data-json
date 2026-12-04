@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6880,
-        "last-update": 1796351832,
-        "last-updated-item": "yt",
+        "update-count": 6881,
+        "last-update": 1796373922,
+        "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -6372,6 +6372,20 @@
                 "note": ""
             },
             {
+                "name": "Rapat Sie Sukacita",
+                "time": "18:30",
+                "time-to": "21:00",
+                "timezone": "WIB",
+                "date": "2026-12-04",
+                "weekday": "fri",
+                "type": "proposal",
+                "place": "Ruang Betlehem",
+                "representative": "Komisi Dewasa",
+                "pic": "Alia Katharina",
+                "status": "y",
+                "note": ""
+            },
+            {
                 "name": "Pertemuan PPL II dan IV",
                 "time": "10:00",
                 "time-to": "11:30",
@@ -6428,6 +6442,34 @@
                 "note": ""
             },
             {
+                "name": "Audisi Pelatihan KML",
+                "time": "11:00",
+                "time-to": "14:00",
+                "timezone": "WIB",
+                "date": "2026-12-05",
+                "weekday": "sat",
+                "type": "proposal",
+                "place": "Gedung Gereja",
+                "representative": "Komisi Musik dan Liturgi",
+                "pic": "Jenny",
+                "status": "y",
+                "note": ""
+            },
+            {
+                "name": "Latihan Drama Sambut Natal ",
+                "time": "15:00",
+                "time-to": "16:00",
+                "timezone": "WIB",
+                "date": "2026-12-05",
+                "weekday": "sat",
+                "type": "proposal",
+                "place": "Gedung Gereja",
+                "representative": "Komisi Anak",
+                "pic": "Dian Aprilia ",
+                "status": "y",
+                "note": ""
+            },
+            {
                 "name": "Menerima PS tamu",
                 "time": "10:30",
                 "time-to": "12:00",
@@ -6454,6 +6496,34 @@
                 "pic": "Gloria",
                 "status": "y",
                 "note": "-"
+            },
+            {
+                "name": "Latihan PS. Amici",
+                "time": "10:00",
+                "time-to": "11:00",
+                "timezone": "WIB",
+                "date": "2026-12-07",
+                "weekday": "mon",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "SD Kristen 03 Eben Haezer",
+                "pic": "Pnt. Natalis Sidanta",
+                "status": "y",
+                "note": ""
+            },
+            {
+                "name": "Percakapan Atestasi Masuk",
+                "time": "10:00",
+                "time-to": "11:00",
+                "timezone": "WIB",
+                "date": "2026-12-07",
+                "weekday": "mon",
+                "type": "proposal",
+                "place": "Ruang Konsistori",
+                "representative": "Majelis Jemaat",
+                "pic": "Pnt. Sriono Sudarso",
+                "status": "y",
+                "note": ""
             },
             {
                 "name": "PS wilayah 11",
@@ -6550,6 +6620,20 @@
                 "place": "Ruang Kana (Lantai 2)",
                 "representative": "Wilayah",
                 "pic": "Andi David Hutabarat",
+                "status": "y",
+                "note": ""
+            },
+            {
+                "name": "Latihan PS. Amici",
+                "time": "10:00",
+                "time-to": "11:00",
+                "timezone": "WIB",
+                "date": "2026-12-08",
+                "weekday": "tue",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "SD Kristen 03 Eben Haezer",
+                "pic": "Pnt. Natalis Sidanta",
                 "status": "y",
                 "note": ""
             },
@@ -6776,6 +6860,20 @@
                 "pic": "Elisabet Widi Andriyani",
                 "status": "y",
                 "note": "Mohon pendampingan petugas sound"
+            },
+            {
+                "name": "Percakapan Atestasi Masuk",
+                "time": "18:30",
+                "time-to": "19:30",
+                "timezone": "WIB",
+                "date": "2026-12-26",
+                "weekday": "sat",
+                "type": "proposal",
+                "place": "Ruang Konsistori",
+                "representative": "Majelis Jemaat",
+                "pic": "Pnt. Paul A.W. Gulo",
+                "status": "y",
+                "note": ""
             },
             {
                 "name": "Perayaan Natal Wilayah 10",
@@ -7294,34 +7392,6 @@
                 "pic": "Kel. Pnt. Sriono Sudarso",
                 "status": "y",
                 "note": "-"
-            },
-            {
-                "name": "Audisi Pelatihan KML",
-                "time": "11:00",
-                "time-to": "14:00",
-                "timezone": "WIB",
-                "date": "2026-12-05",
-                "weekday": "sat",
-                "type": "proposal",
-                "place": "Gedung Gereja",
-                "representative": "Komisi Musik dan Liturgi",
-                "pic": "Jenny",
-                "status": "w",
-                "note": ""
-            },
-            {
-                "name": "Rapat Sie Sukacita",
-                "time": "18:30",
-                "time-to": "21:00",
-                "timezone": "WIB",
-                "date": "2026-12-04",
-                "weekday": "fri",
-                "type": "proposal",
-                "place": "Ruang Betlehem",
-                "representative": "Komisi Dewasa",
-                "pic": "Alia Katharina",
-                "status": "w",
-                "note": ""
             }
         ],
         "backend": {
