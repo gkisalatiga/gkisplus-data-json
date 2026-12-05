@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6883,
-        "last-update": 1796420822,
-        "last-updated-item": "yt",
+        "update-count": 6884,
+        "last-update": 1796449456,
+        "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -6984,7 +6984,7 @@
                 "place": "Gedung Gereja",
                 "representative": "Komisi Pemuda",
                 "pic": "Gloria",
-                "status": "w",
+                "status": "y",
                 "note": ""
             },
             {
@@ -7396,7 +7396,7 @@
             {
                 "name": "Koordinasi MJP & Pembimbing KR",
                 "time": "10:00",
-                "time-to": "00:00",
+                "time-to": "12:00",
                 "timezone": "WIB",
                 "date": "2026-12-05",
                 "weekday": "sat",
@@ -7404,7 +7404,7 @@
                 "place": "Ruang Konsistori",
                 "representative": "Majelis Jemaat",
                 "pic": "Samuel Martono",
-                "status": "w",
+                "status": "y",
                 "note": "Tidak perlu snack"
             },
             {
@@ -7418,7 +7418,7 @@
                 "place": "Ruang Studio",
                 "representative": "Komisi Remaja",
                 "pic": "Nareswari",
-                "status": "w",
+                "status": "y",
                 "note": "-"
             }
         ],
