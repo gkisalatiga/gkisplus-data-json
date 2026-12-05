@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6885,
-        "last-update": 1796461666,
+        "update-count": 6886,
+        "last-update": 1796483079,
         "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -6551,6 +6551,34 @@
                 "note": ""
             },
             {
+                "name": "Koordinasi MJP & Pembimbing KR",
+                "time": "10:00",
+                "time-to": "12:00",
+                "timezone": "WIB",
+                "date": "2026-12-05",
+                "weekday": "sat",
+                "type": "proposal",
+                "place": "Ruang Konsistori",
+                "representative": "Majelis Jemaat",
+                "pic": "Samuel Martono",
+                "status": "y",
+                "note": "Tidak perlu snack"
+            },
+            {
+                "name": "Latihan Pemusik Petugas Natal KR\u201926",
+                "time": "10:00",
+                "time-to": "12:00",
+                "timezone": "WIB",
+                "date": "2026-12-05",
+                "weekday": "sat",
+                "type": "proposal",
+                "place": "Ruang Studio",
+                "representative": "Komisi Remaja",
+                "pic": "Nareswari",
+                "status": "y",
+                "note": "-"
+            },
+            {
                 "name": "Menerima PS tamu",
                 "time": "10:30",
                 "time-to": "12:00",
@@ -6589,7 +6617,7 @@
                 "place": "Ruang Kana (Lantai 2)",
                 "representative": "SD Kristen 03 Eben Haezer",
                 "pic": "Pnt. Natalis Sidanta",
-                "status": "y",
+                "status": "c",
                 "note": ""
             },
             {
@@ -6605,6 +6633,20 @@
                 "pic": "Pnt. Sriono Sudarso",
                 "status": "y",
                 "note": ""
+            },
+            {
+                "name": "Rapat Khusu BPMJ",
+                "time": "18:00",
+                "time-to": "21:00",
+                "timezone": "WIB",
+                "date": "2026-12-07",
+                "weekday": "mon",
+                "type": "proposal",
+                "place": "Ruang Konsistori",
+                "representative": "Majelis Jemaat",
+                "pic": "Pnt. Sriono Sudarso",
+                "status": "y",
+                "note": "-"
             },
             {
                 "name": "PS wilayah 11",
@@ -6745,6 +6787,20 @@
                 "pic": "Van Gouh Arimatea",
                 "status": "y",
                 "note": "-"
+            },
+            {
+                "name": "Gladi Kotor PS. Efrata",
+                "time": "17:00",
+                "time-to": "18:30",
+                "timezone": "WIB",
+                "date": "2026-12-10",
+                "weekday": "thu",
+                "type": "proposal",
+                "place": "Gedung Gereja",
+                "representative": "Komisi Usia Lanjut",
+                "pic": "Bu Wardjini",
+                "status": "y",
+                "note": ""
             },
             {
                 "name": "Gladi Sambut Natal",
@@ -7475,31 +7531,17 @@
                 "note": "-"
             },
             {
-                "name": "Koordinasi MJP & Pembimbing KR",
-                "time": "10:00",
-                "time-to": "12:00",
+                "name": "Latihan Petugas Natal KR\u201926",
+                "time": "13:00",
+                "time-to": "15:00",
                 "timezone": "WIB",
-                "date": "2026-12-05",
-                "weekday": "sat",
-                "type": "proposal",
-                "place": "Ruang Konsistori",
-                "representative": "Majelis Jemaat",
-                "pic": "Samuel Martono",
-                "status": "y",
-                "note": "Tidak perlu snack"
-            },
-            {
-                "name": "Latihan Pemusik Petugas Natal KR\u201926",
-                "time": "10:00",
-                "time-to": "12:00",
-                "timezone": "WIB",
-                "date": "2026-12-05",
-                "weekday": "sat",
+                "date": "2026-12-06",
+                "weekday": "sun",
                 "type": "proposal",
                 "place": "Ruang Studio",
                 "representative": "Komisi Remaja",
-                "pic": "Nareswari",
-                "status": "y",
+                "pic": "Nathanael",
+                "status": "w",
                 "note": "-"
             }
         ],
