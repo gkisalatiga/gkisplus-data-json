@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6892,
-        "last-update": 1796583404,
-        "last-updated-item": "yt",
+        "update-count": 6893,
+        "last-update": 1796595144,
+        "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -7536,6 +7536,34 @@
                 "place": "Ruang Kapernaum",
                 "representative": "Komisi Musik dan Liturgi",
                 "pic": "Anti",
+                "status": "w",
+                "note": ""
+            },
+            {
+                "name": "Latihan Petugas Natal SODA",
+                "time": "19:00",
+                "time-to": "21:00",
+                "timezone": "WIB",
+                "date": "2026-12-07",
+                "weekday": "mon",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "Komisi Pemuda",
+                "pic": "Akhe",
+                "status": "w",
+                "note": "-"
+            },
+            {
+                "name": "Latihan Petugas Natal SODA",
+                "time": "19:00",
+                "time-to": "21:00",
+                "timezone": "WIB",
+                "date": "2026-12-13",
+                "weekday": "sun",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "Komisi Pemuda",
+                "pic": "Gloria",
                 "status": "w",
                 "note": ""
             }
