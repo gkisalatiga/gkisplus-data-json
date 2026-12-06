@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6887,
-        "last-update": 1796497168,
-        "last-updated-item": "yt",
+        "update-count": 6888,
+        "last-update": 1796534911,
+        "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -7534,6 +7534,20 @@
                 "place": "Ruang Studio",
                 "representative": "Komisi Remaja",
                 "pic": "Nathanael",
+                "status": "w",
+                "note": "-"
+            },
+            {
+                "name": "Latihan musik persiapan sambut natal KA",
+                "time": "11:30",
+                "time-to": "12:50",
+                "timezone": "WIB",
+                "date": "2026-12-06",
+                "weekday": "sun",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "Komisi Anak",
+                "pic": "Dian Malaikosa",
                 "status": "w",
                 "note": "-"
             }
