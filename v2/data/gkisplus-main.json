@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6895,
-        "last-update": 1796622674,
+        "update-count": 6896,
+        "last-update": 1796667233,
         "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -6546,6 +6546,34 @@
                 "note": "-"
             },
             {
+                "name": "Latihan Petugas Natal KR\u201926",
+                "time": "13:00",
+                "time-to": "15:00",
+                "timezone": "WIB",
+                "date": "2026-12-06",
+                "weekday": "sun",
+                "type": "proposal",
+                "place": "Ruang Kana",
+                "representative": "Komisi Remaja",
+                "pic": "Nathanael",
+                "status": "y",
+                "note": "-"
+            },
+            {
+                "name": "Latihan musik persiapan sambut natal KA",
+                "time": "11:30",
+                "time-to": "12:50",
+                "timezone": "WIB",
+                "date": "2026-12-06",
+                "weekday": "sun",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "Komisi Anak",
+                "pic": "Dian Malaikosa",
+                "status": "y",
+                "note": "-"
+            },
+            {
                 "name": "Latihan PS. Amici",
                 "time": "10:00",
                 "time-to": "11:00",
@@ -6585,6 +6613,20 @@
                 "representative": "Majelis Jemaat",
                 "pic": "Pnt. Sriono Sudarso",
                 "status": "y",
+                "note": "-"
+            },
+            {
+                "name": "Latihan Petugas Natal SODA",
+                "time": "19:00",
+                "time-to": "21:00",
+                "timezone": "WIB",
+                "date": "2026-12-07",
+                "weekday": "mon",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "Komisi Pemuda",
+                "pic": "Akhe",
+                "status": "w",
                 "note": "-"
             },
             {
@@ -6700,6 +6742,20 @@
                 "note": ""
             },
             {
+                "name": "Latihan Pemusik Natal SODA",
+                "time": "19:00",
+                "time-to": "22:00",
+                "timezone": "WIB",
+                "date": "2026-12-08",
+                "weekday": "tue",
+                "type": "proposal",
+                "place": "Gedung Gereja",
+                "representative": "Komisi Pemuda",
+                "pic": "Mario Pattisina",
+                "status": "w",
+                "note": "-"
+            },
+            {
                 "name": "Kegiatan bersama POSG",
                 "time": "07:00",
                 "time-to": "10:00",
@@ -6712,6 +6768,20 @@
                 "pic": "Kepala Sekolah",
                 "status": "y",
                 "note": "Memakai gereja apabila cuaca tidak mendukung/hujan"
+            },
+            {
+                "name": "Seleksi calon Guru SDK 3 dan 4",
+                "time": "08:00",
+                "time-to": "11:30",
+                "timezone": "WIB",
+                "date": "2026-12-09",
+                "weekday": "wed",
+                "type": "proposal",
+                "place": "Ruang Kapernaum",
+                "representative": "YPE",
+                "pic": "Iryatun Trikorini ",
+                "status": "w",
+                "note": "Terima kasih "
             },
             {
                 "name": "Gladi bersih Sambut Natal SMP Kr 2 Salatiga",
@@ -6798,6 +6868,20 @@
                 "note": ""
             },
             {
+                "name": "Latihan PS GKI",
+                "time": "18:30",
+                "time-to": "20:00",
+                "timezone": "WIB",
+                "date": "2026-12-11",
+                "weekday": "fri",
+                "type": "proposal",
+                "place": "Ruang Kapernaum",
+                "representative": "Komisi Musik dan Liturgi",
+                "pic": "Anti",
+                "status": "w",
+                "note": ""
+            },
+            {
                 "name": "Sambut Natal Komisi Anak",
                 "time": "15:00",
                 "time-to": "18:00",
@@ -6824,6 +6908,20 @@
                 "pic": "Kezia",
                 "status": "y",
                 "note": "-"
+            },
+            {
+                "name": "Latihan Petugas Natal SODA",
+                "time": "19:00",
+                "time-to": "21:00",
+                "timezone": "WIB",
+                "date": "2026-12-13",
+                "weekday": "sun",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "Komisi Pemuda",
+                "pic": "Gloria",
+                "status": "w",
+                "note": ""
             },
             {
                 "name": "Gladi Bersih Ibadah Natal SD Kristen 04 Eben Haezer",
@@ -6880,6 +6978,34 @@
                 "pic": "Widia Prayogo",
                 "status": "y",
                 "note": "Gladi Sambut Natal KUL"
+            },
+            {
+                "name": "Latihan Cantata 24 Desember",
+                "time": "19:00",
+                "time-to": "21:00",
+                "timezone": "WIB",
+                "date": "2026-12-15",
+                "weekday": "tue",
+                "type": "proposal",
+                "place": "Gedung Gereja",
+                "representative": "Komisi Musik dan Liturgi",
+                "pic": "Kezia",
+                "status": "w",
+                "note": ""
+            },
+            {
+                "name": "Pertemuan orang tua kelas 6",
+                "time": "07:00",
+                "time-to": "10:00",
+                "timezone": "WIB",
+                "date": "2026-12-15",
+                "weekday": "tue",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "SD Kristen 03 Eben Haezer",
+                "pic": "Kepala Sekolah",
+                "status": "w",
+                "note": ""
             },
             {
                 "name": "Gladi Sambut Natal Anak SD Kr. 03",
@@ -7034,6 +7160,20 @@
                 "pic": "\u00ccbu Djini",
                 "status": "y",
                 "note": "-"
+            },
+            {
+                "name": "PA Wilayah 5",
+                "time": "18:00",
+                "time-to": "20:00",
+                "timezone": "WIB",
+                "date": "2027-01-12",
+                "weekday": "tue",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "Wilayah",
+                "pic": "Dwi Handari",
+                "status": "w",
+                "note": ""
             },
             {
                 "name": "Gladi Kotor Natal SODA",
@@ -7470,130 +7610,18 @@
                 "note": "-"
             },
             {
-                "name": "Latihan Petugas Natal KR\u201926",
-                "time": "13:00",
-                "time-to": "15:00",
+                "name": "Persiapan Perjamuan Kudus Wil. 2&8",
+                "time": "17:00",
+                "time-to": "18:00",
                 "timezone": "WIB",
-                "date": "2026-12-06",
-                "weekday": "sun",
-                "type": "proposal",
-                "place": "Ruang Kana",
-                "representative": "Komisi Remaja",
-                "pic": "Nathanael",
-                "status": "y",
-                "note": "-"
-            },
-            {
-                "name": "Latihan musik persiapan sambut natal KA",
-                "time": "11:30",
-                "time-to": "12:50",
-                "timezone": "WIB",
-                "date": "2026-12-06",
-                "weekday": "sun",
-                "type": "proposal",
-                "place": "Ruang Kana (Lantai 2)",
-                "representative": "Komisi Anak",
-                "pic": "Dian Malaikosa",
-                "status": "y",
-                "note": "-"
-            },
-            {
-                "name": "PA Wilayah 5",
-                "time": "18:00",
-                "time-to": "20:00",
-                "timezone": "WIB",
-                "date": "2027-01-12",
+                "date": "2027-01-05",
                 "weekday": "tue",
                 "type": "proposal",
-                "place": "Ruang Kana (Lantai 2)",
+                "place": "Ruang Betlehem",
                 "representative": "Wilayah",
-                "pic": "Dwi Handari",
+                "pic": "Elly Yoel",
                 "status": "w",
                 "note": ""
-            },
-            {
-                "name": "Latihan Cantata 24 Desember",
-                "time": "19:00",
-                "time-to": "21:00",
-                "timezone": "WIB",
-                "date": "2026-12-15",
-                "weekday": "tue",
-                "type": "proposal",
-                "place": "Gedung Gereja",
-                "representative": "Komisi Musik dan Liturgi",
-                "pic": "Kezia",
-                "status": "w",
-                "note": ""
-            },
-            {
-                "name": "Latihan PS GKI",
-                "time": "18:30",
-                "time-to": "20:00",
-                "timezone": "WIB",
-                "date": "2026-12-11",
-                "weekday": "fri",
-                "type": "proposal",
-                "place": "Ruang Kapernaum",
-                "representative": "Komisi Musik dan Liturgi",
-                "pic": "Anti",
-                "status": "w",
-                "note": ""
-            },
-            {
-                "name": "Latihan Petugas Natal SODA",
-                "time": "19:00",
-                "time-to": "21:00",
-                "timezone": "WIB",
-                "date": "2026-12-07",
-                "weekday": "mon",
-                "type": "proposal",
-                "place": "Ruang Kana (Lantai 2)",
-                "representative": "Komisi Pemuda",
-                "pic": "Akhe",
-                "status": "w",
-                "note": "-"
-            },
-            {
-                "name": "Latihan Petugas Natal SODA",
-                "time": "19:00",
-                "time-to": "21:00",
-                "timezone": "WIB",
-                "date": "2026-12-13",
-                "weekday": "sun",
-                "type": "proposal",
-                "place": "Ruang Kana (Lantai 2)",
-                "representative": "Komisi Pemuda",
-                "pic": "Gloria",
-                "status": "w",
-                "note": ""
-            },
-            {
-                "name": "Pertemuan orang tua kelas 6",
-                "time": "07:00",
-                "time-to": "10:00",
-                "timezone": "WIB",
-                "date": "2026-12-15",
-                "weekday": "tue",
-                "type": "proposal",
-                "place": "Ruang Kana (Lantai 2)",
-                "representative": "SD Kristen 03 Eben Haezer",
-                "pic": "Kepala Sekolah",
-                "status": "w",
-                "note": ""
-            },
-            {
-                "name": "Latihan Pemusik Natal SODA",
-                "time": "19:00",
-                "time-to": "22:00",
-                "timezone": "WIB",
-                "date": "2026-12-08",
-                "weekday": "tue",
-                "type": "proposal",
-                "place": "Gedung Gereja",
-                "representative": "Komisi Pemuda",
-                "pic": "Mario Pattisina",
-                "status": "w",
-                "note": "-"
             }
         ],
         "backend": {
