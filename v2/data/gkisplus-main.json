@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6896,
-        "last-update": 1796667233,
-        "last-updated-item": "agenda",
+        "update-count": 6897,
+        "last-update": 1796688408,
+        "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -20,6 +20,34 @@
         "yt": [
             {
                 "content": [
+                    {
+                        "title": "SaRen Pagi | 8 Des 2026 | Allah Peduli di Tengah Lelah Selalu ada Pengharapan",
+                        "date": "2026-12-07",
+                        "desc": "Dibawakan oleh Bpk. Andy Hutabarat",
+                        "link": "https://www.youtube.com/watch?v=M4HYZOIhJWs",
+                        "thumbnail": "https://i.ytimg.com/vi/M4HYZOIhJWs/hqdefault.jpg"
+                    },
+                    {
+                        "title": "SaRen Pagi | 10 Des 2026 | Allah Peduli, Anda Juga?",
+                        "date": "2026-12-07",
+                        "desc": "Dibawakan oleh Pdt. Em. Iman Santoso",
+                        "link": "https://www.youtube.com/watch?v=raKQUsBvJJg",
+                        "thumbnail": "https://i.ytimg.com/vi/raKQUsBvJJg/hqdefault.jpg"
+                    },
+                    {
+                        "title": "SaRen Pagi | 9 Des 2026 | Anak Kecil dan Suratnya",
+                        "date": "2026-12-07",
+                        "desc": "Dibawakan oleh Sdri. Chrisandy",
+                        "link": "https://www.youtube.com/watch?v=1fsoNkoyodM",
+                        "thumbnail": "https://i.ytimg.com/vi/1fsoNkoyodM/hqdefault.jpg"
+                    },
+                    {
+                        "title": "SaRen Pagi | 7 Des 2026 | Allah Peduli",
+                        "date": "2026-12-07",
+                        "desc": "Dibawakan oleh Pnt. Shielly Gunawan",
+                        "link": "https://www.youtube.com/watch?v=huBghijs2dI",
+                        "thumbnail": "https://i.ytimg.com/vi/huBghijs2dI/hqdefault.jpg"
+                    },
                     {
                         "title": "SaRen Pagi | 5 Des 2026 | Chat Yang Tidak Dibalas tetapi Doa Yang Selalu Dijawab",
                         "date": "2026-12-04",
@@ -201,34 +229,6 @@
                         "desc": "Dibawakan oleh Ibu Wahyu Pujiati",
                         "link": "https://www.youtube.com/watch?v=2d_WgofYdIk",
                         "thumbnail": "https://i.ytimg.com/vi/2d_WgofYdIk/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 30 Okt 2026 | Cara Yesus Diasuh",
-                        "date": "2026-10-29",
-                        "desc": "Dibawakan oleh Pdt. Yefta Setiawan Krisgunadi",
-                        "link": "https://www.youtube.com/watch?v=yj18VlsQ4AM",
-                        "thumbnail": "https://i.ytimg.com/vi/yj18VlsQ4AM/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 29 Okt 2026 | Orang Tua Menjadi Teladan, Pemuda Menjadi Harapan Bangsa",
-                        "date": "2026-10-28",
-                        "desc": "Dibawakan oleh Sdri. Gita Kartika Dewi",
-                        "link": "https://www.youtube.com/watch?v=Dg_rnut-Do4",
-                        "thumbnail": "https://i.ytimg.com/vi/Dg_rnut-Do4/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 28 Okt 2026 | Bukan Ketakutan Namun Keberanian Menyatakan Kebenaran",
-                        "date": "2026-10-27",
-                        "desc": "Dibawakan oleh Bpk. R. H Dwi Prasetyo",
-                        "link": "https://www.youtube.com/watch?v=Z_tya1mfwe4",
-                        "thumbnail": "https://i.ytimg.com/vi/Z_tya1mfwe4/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 24 Okt 2026 | Keluarga Rukun, Mengalami Berkat Tuhan",
-                        "date": "2026-10-23",
-                        "desc": "Dibawakan oleh Ibu Enny Kartikaningsih",
-                        "link": "https://www.youtube.com/watch?v=zbOYEn4y5BI",
-                        "thumbnail": "https://i.ytimg.com/vi/zbOYEn4y5BI/hqdefault.jpg"
                     }
                 ],
                 "last-update": "-",
