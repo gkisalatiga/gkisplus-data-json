@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6900,
-        "last-update": 1796766068,
-        "last-updated-item": "agenda",
+        "update-count": 6901,
+        "last-update": 1796775836,
+        "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -21,6 +21,13 @@
             {
                 "content": [
                     {
+                        "title": "SaRen Pagi | 9 Des 2026 | Anak Kecil dan Suratnya",
+                        "date": "2026-12-07",
+                        "desc": "Dibawakan oleh Sdri. Chrisandy",
+                        "link": "https://www.youtube.com/watch?v=1fsoNkoyodM",
+                        "thumbnail": "https://i.ytimg.com/vi/1fsoNkoyodM/hqdefault.jpg"
+                    },
+                    {
                         "title": "SaRen Pagi | 8 Des 2026 | Allah Peduli di Tengah Lelah Selalu ada Pengharapan",
                         "date": "2026-12-07",
                         "desc": "Dibawakan oleh Bpk. Andy Hutabarat",
@@ -33,13 +40,6 @@
                         "desc": "Dibawakan oleh Pdt. Em. Iman Santoso",
                         "link": "https://www.youtube.com/watch?v=raKQUsBvJJg",
                         "thumbnail": "https://i.ytimg.com/vi/raKQUsBvJJg/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 9 Des 2026 | Anak Kecil dan Suratnya",
-                        "date": "2026-12-07",
-                        "desc": "Dibawakan oleh Sdri. Chrisandy",
-                        "link": "https://www.youtube.com/watch?v=1fsoNkoyodM",
-                        "thumbnail": "https://i.ytimg.com/vi/1fsoNkoyodM/hqdefault.jpg"
                     },
                     {
                         "title": "SaRen Pagi | 7 Des 2026 | Allah Peduli",
