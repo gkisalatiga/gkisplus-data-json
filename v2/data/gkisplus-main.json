@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6905,
-        "last-update": 1796913670,
-        "last-updated-item": "agenda",
+        "update-count": 6906,
+        "last-update": 1796934218,
+        "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -20,6 +20,13 @@
         "yt": [
             {
                 "content": [
+                    {
+                        "title": "SaRen Pagi | 11 Des 2026 | Menanti Dengan Penuh Harap",
+                        "date": "2026-12-10",
+                        "desc": "Dibawakan oleh Ibu Melia Aditya",
+                        "link": "https://www.youtube.com/watch?v=8u_AJVdF_Fk",
+                        "thumbnail": "https://i.ytimg.com/vi/8u_AJVdF_Fk/hqdefault.jpg"
+                    },
                     {
                         "title": "SaRen Pagi | 10 Des 2026 | Allah Peduli, Anda Juga?",
                         "date": "2026-12-07",
@@ -222,13 +229,6 @@
                         "desc": "Dibawakan oleh Pnt. July Silooy",
                         "link": "https://www.youtube.com/watch?v=MsPP2yhLjmI",
                         "thumbnail": "https://i.ytimg.com/vi/MsPP2yhLjmI/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 31 Okt 2026 | Better Than Yesterday",
-                        "date": "2026-10-30",
-                        "desc": "Dibawakan oleh Ibu Wahyu Pujiati",
-                        "link": "https://www.youtube.com/watch?v=2d_WgofYdIk",
-                        "thumbnail": "https://i.ytimg.com/vi/2d_WgofYdIk/hqdefault.jpg"
                     }
                 ],
                 "last-update": "-",
