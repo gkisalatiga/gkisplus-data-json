@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6906,
-        "last-update": 1796934218,
-        "last-updated-item": "yt",
+        "update-count": 6907,
+        "last-update": 1796973909,
+        "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -7537,6 +7537,20 @@
                 "place": "Gedung Gereja",
                 "representative": "Komisi Musik dan Liturgi",
                 "pic": "Jenny",
+                "status": "w",
+                "note": ""
+            },
+            {
+                "name": "Latihan drama sambut Natal KUL",
+                "time": "18:00",
+                "time-to": "20:00",
+                "timezone": "WIB",
+                "date": "2026-12-11",
+                "weekday": "fri",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "Komisi Usia Lanjut",
+                "pic": "Alia Katharini",
                 "status": "w",
                 "note": ""
             }
