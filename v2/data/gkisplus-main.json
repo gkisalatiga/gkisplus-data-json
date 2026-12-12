@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6909,
-        "last-update": 1797009376,
+        "update-count": 6910,
+        "last-update": 1797079479,
         "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -2426,6 +2426,15 @@
         "pdf": {
             "wj": [
                 {
+                    "title": "Warta Jemaat 13 Desember 2026",
+                    "date": "2026-12-12",
+                    "link": "https://drive.google.com/file/d/1DCgnawMhGxCC3NSC4OIsiG6cnif3utQu/view",
+                    "post-page": "https://gkisalatiga.org/warta-jemaat-13-desember-2026/",
+                    "thumbnail": "https://drive.google.com/thumbnail?authuser=0&sz=w300&id=1DCgnawMhGxCC3NSC4OIsiG6cnif3utQu",
+                    "id": "1DCgnawMhGxCC3NSC4OIsiG6cnif3utQu",
+                    "size": "3.20 MB"
+                },
+                {
                     "title": "Warta Jemaat 6 Desember 2026",
                     "date": "2026-12-05",
                     "link": "https://drive.google.com/file/d/1sU4cFkM-Q-WN7fgYIMx1NHjkPGTPjajH/view",
@@ -3525,6 +3534,15 @@
                 }
             ],
             "liturgi": [
+                {
+                    "title": "Tata Ibadah Minggu 13 Desember 2026 - Adven III",
+                    "date": "2026-12-12",
+                    "link": "https://drive.google.com/file/d/1WXDrIsaZSr9cyHyAmH4NKyXo4eo52e34/view",
+                    "post-page": "https://gkisalatiga.org/tata-ibadah-minggu-13-desember-2026-minggu-adven-iii/",
+                    "thumbnail": "https://drive.google.com/thumbnail?authuser=0&sz=w300&id=1WXDrIsaZSr9cyHyAmH4NKyXo4eo52e34",
+                    "id": "1WXDrIsaZSr9cyHyAmH4NKyXo4eo52e34",
+                    "size": "0.54 MB"
+                },
                 {
                     "title": "Tata Ibadah Minggu 6 Desember 2026 - Adven II",
                     "date": "2026-12-05",
@@ -6073,11 +6091,47 @@
                 "is_shown_ios": 1
             },
             {
-                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_natal_ka_2.webp",
-                "title": "Sambut Natal KA",
+                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_ibadah_minggu.webp",
+                "title": "Ibadah Minggu Adven III",
                 "type": "poster",
-                "date-created": "2026-11-28",
-                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_natal_ka_2.webp",
+                "date-created": "2026-12-12",
+                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_ibadah_minggu.webp",
+                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
+                "is_shown_ios": 1
+            },
+            {
+                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_usda_kr.webp",
+                "title": "USDA Komisi Remaja",
+                "type": "poster",
+                "date-created": "2026-12-12",
+                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_usda_kr.webp",
+                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
+                "is_shown_ios": 1
+            },
+            {
+                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mj_4.webp",
+                "title": "Layanan Konsultasi Hukum",
+                "type": "poster",
+                "date-created": "2026-12-12",
+                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_mj_4.webp",
+                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
+                "is_shown_ios": 1
+            },
+            {
+                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_6.webp",
+                "title": "Sambut Natal Usia Lanjut",
+                "type": "poster",
+                "date-created": "2026-12-12",
+                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_6.webp",
+                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
+                "is_shown_ios": 1
+            },
+            {
+                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_4.webp",
+                "title": "Natal Bersama Kota Salatiga",
+                "type": "poster",
+                "date-created": "2026-12-12",
+                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_4.webp",
                 "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
                 "is_shown_ios": 1
             },
@@ -6109,6 +6163,33 @@
                 "is_shown_ios": 1
             },
             {
+                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_5.webp",
+                "title": "Natal Komisi Remaja",
+                "type": "poster",
+                "date-created": "2026-12-12",
+                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_5.webp",
+                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
+                "is_shown_ios": 1
+            },
+            {
+                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_kambium.webp",
+                "title": "KTB Komisi Dewasa",
+                "type": "poster",
+                "date-created": "2026-12-12",
+                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_kambium.webp",
+                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
+                "is_shown_ios": 1
+            },
+            {
+                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_ka_5.webp",
+                "title": "Informasi Sekolah Minggu",
+                "type": "poster",
+                "date-created": "2026-12-12",
+                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_ka_5.webp",
+                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
+                "is_shown_ios": 1
+            },
+            {
                 "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_kp_2.webp",
                 "title": "Informasi Persekutuan SoDa",
                 "type": "poster",
@@ -6132,6 +6213,15 @@
                 "type": "poster",
                 "date-created": "2026-12-05",
                 "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_baptis_anak_sidi.webp",
+                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
+                "is_shown_ios": 1
+            },
+            {
+                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_scmt_2.webp",
+                "title": "Seleksi Calon Mahasiswa Teologi",
+                "type": "poster",
+                "date-created": "2026-12-12",
+                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_scmt_2.webp",
                 "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
                 "is_shown_ios": 1
             }
