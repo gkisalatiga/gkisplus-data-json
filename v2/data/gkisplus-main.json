@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6911,
-        "last-update": 1797088608,
+        "update-count": 6912,
+        "last-update": 1797141639,
         "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -6511,6 +6511,20 @@
                 "note": ""
             },
             {
+                "name": "Latihan petugas 13 Desember",
+                "time": "19:00",
+                "time-to": "21:30",
+                "timezone": "WIB",
+                "date": "2026-12-12",
+                "weekday": "sat",
+                "type": "proposal",
+                "place": "Gedung Gereja",
+                "representative": "Komisi Musik dan Liturgi",
+                "pic": "Jenny",
+                "status": "w",
+                "note": ""
+            },
+            {
                 "name": "Latihan Cantata 24 Desember",
                 "time": "18:30",
                 "time-to": "21:30",
@@ -6565,6 +6579,34 @@
                 "pic": "Anti",
                 "status": "y",
                 "note": ""
+            },
+            {
+                "name": "Latihan Petugas Natal KR \u201826",
+                "time": "12:00",
+                "time-to": "14:00",
+                "timezone": "WIB",
+                "date": "2026-12-13",
+                "weekday": "sun",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2) ",
+                "representative": "Komisi Remaja",
+                "pic": "Nathanael",
+                "status": "y",
+                "note": "-"
+            },
+            {
+                "name": "Latihann persiapan natal soda ",
+                "time": "19:00",
+                "time-to": "22:00",
+                "timezone": "WIB",
+                "date": "2026-12-13",
+                "weekday": "sun",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "Komisi Pemuda",
+                "pic": "Akhe",
+                "status": "w",
+                "note": "-"
             },
             {
                 "name": "Gladi Bersih Ibadah Natal SD Kristen 04 Eben Haezer",
@@ -6746,6 +6788,20 @@
                 "representative": "Komisi Dewasa",
                 "pic": "Alia Katharina",
                 "status": "y",
+                "note": ""
+            },
+            {
+                "name": "Latihan Cantata 24 Desember",
+                "time": "11:00",
+                "time-to": "13:00",
+                "timezone": "WIB",
+                "date": "2026-12-16",
+                "weekday": "wed",
+                "type": "proposal",
+                "place": "Gedung Gereja",
+                "representative": "Komisi Musik dan Liturgi",
+                "pic": "Kezia",
+                "status": "w",
                 "note": ""
             },
             {
@@ -7575,44 +7631,30 @@
                 "note": "-"
             },
             {
-                "name": "Latihan Cantata 24 Desember",
-                "time": "11:00",
-                "time-to": "13:00",
-                "timezone": "WIB",
-                "date": "2026-12-16",
-                "weekday": "wed",
-                "type": "proposal",
-                "place": "Gedung Gereja",
-                "representative": "Komisi Musik dan Liturgi",
-                "pic": "Kezia",
-                "status": "w",
-                "note": ""
-            },
-            {
-                "name": "Latihan petugas 13 Desember",
+                "name": "Latihan Pemusik Natal SODA",
                 "time": "19:00",
-                "time-to": "21:30",
+                "time-to": "22:30",
                 "timezone": "WIB",
-                "date": "2026-12-12",
-                "weekday": "sat",
+                "date": "2026-12-15",
+                "weekday": "tue",
                 "type": "proposal",
-                "place": "Gedung Gereja",
-                "representative": "Komisi Musik dan Liturgi",
-                "pic": "Jenny",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "Komisi Pemuda",
+                "pic": "Mario Pattisina",
                 "status": "w",
-                "note": ""
+                "note": "-"
             },
             {
-                "name": "Latihan Petugas Natal KR \u201826",
-                "time": "12:00",
-                "time-to": "14:00",
+                "name": "Latihan Pemusik Natal SODA",
+                "time": "19:00",
+                "time-to": "22:30",
                 "timezone": "WIB",
-                "date": "2026-12-13",
-                "weekday": "sun",
+                "date": "2026-12-17",
+                "weekday": "thu",
                 "type": "proposal",
-                "place": "Ruang Studio",
-                "representative": "Komisi Remaja",
-                "pic": "Nathanael",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "Komisi Pemuda",
+                "pic": "Mario Pattisina",
                 "status": "w",
                 "note": "-"
             }
