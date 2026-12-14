@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6918,
-        "last-update": 1797249790,
-        "last-updated-item": "agenda",
+        "update-count": 6919,
+        "last-update": 1797265766,
+        "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -20,6 +20,13 @@
         "yt": [
             {
                 "content": [
+                    {
+                        "title": "SaRen Pagi | 14 Des 2026 | Allah Tidak Akan Pernah Membiarkan",
+                        "date": "2026-12-14",
+                        "desc": "Dibawakan oleh Ibu Indriani Wijayanti",
+                        "link": "https://www.youtube.com/watch?v=9q3MzEznxwk",
+                        "thumbnail": "https://i.ytimg.com/vi/9q3MzEznxwk/hqdefault.jpg"
+                    },
                     {
                         "title": "SaRen Pagi | 11 Des 2026 | Menanti Dengan Penuh Harap",
                         "date": "2026-12-10",
@@ -222,13 +229,6 @@
                         "desc": "Dibawakan oleh Ibu Yuliani Nugroho",
                         "link": "https://www.youtube.com/watch?v=dIoCp2rNkK4",
                         "thumbnail": "https://i.ytimg.com/vi/dIoCp2rNkK4/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 2 Nov 2026 | Selalu Baru",
-                        "date": "2026-11-05",
-                        "desc": "Dibawakan oleh Pnt. July Silooy",
-                        "link": "https://www.youtube.com/watch?v=MsPP2yhLjmI",
-                        "thumbnail": "https://i.ytimg.com/vi/MsPP2yhLjmI/hqdefault.jpg"
                     }
                 ],
                 "last-update": "-",
