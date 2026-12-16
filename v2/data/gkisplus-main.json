@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6922,
-        "last-update": 1797396520,
-        "last-updated-item": "agenda",
+        "update-count": 6923,
+        "last-update": 1797403765,
+        "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -20,6 +20,13 @@
         "yt": [
             {
                 "content": [
+                    {
+                        "title": "SaRen Pagi | 16 Des 2026 | Allah Peduli",
+                        "date": "2026-12-15",
+                        "desc": "Dibawakan oleh Pnt. Hananto Seno",
+                        "link": "https://www.youtube.com/watch?v=RaoB75IjqeE",
+                        "thumbnail": "https://i.ytimg.com/vi/RaoB75IjqeE/hqdefault.jpg"
+                    },
                     {
                         "title": "SaRen Pagi | 15 Des 2026 | Bersukacitalah",
                         "date": "2026-12-14",
@@ -222,13 +229,6 @@
                         "desc": "Dibawakan oleh Ibu Prijani",
                         "link": "https://www.youtube.com/watch?v=8yi8a7k38Xo",
                         "thumbnail": "https://i.ytimg.com/vi/8yi8a7k38Xo/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 5 Nov 2026 | Salam Tiga Jari (I Yoh 5:6-8)",
-                        "date": "2026-11-04",
-                        "desc": "Dibawakan oleh Pdt. Em. Yahya Wijaya",
-                        "link": "https://www.youtube.com/watch?v=iidRxFoXRjA",
-                        "thumbnail": "https://i.ytimg.com/vi/iidRxFoXRjA/hqdefault.jpg"
                     }
                 ],
                 "last-update": "-",
