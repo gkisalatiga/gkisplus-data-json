@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6927,
-        "last-update": 1797493911,
-        "last-updated-item": "yt",
+        "update-count": 6928,
+        "last-update": 1797505721,
+        "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -6400,6 +6400,20 @@
                 "note": "-"
             },
             {
+                "name": "Pelatihan Electone Mandiri",
+                "time": "12:00",
+                "time-to": "14:00",
+                "timezone": "WIB",
+                "date": "2026-12-17",
+                "weekday": "thu",
+                "type": "proposal",
+                "place": "Gedung Gereja",
+                "representative": "Komisi Musik dan Liturgi",
+                "pic": "Erin",
+                "status": "y",
+                "note": ""
+            },
+            {
                 "name": "Persiapan pengiring Ibadah/ Mandiri Electone",
                 "time": "14:00",
                 "time-to": "16:00",
@@ -6412,6 +6426,20 @@
                 "pic": "retty (mama Karinda)",
                 "status": "y",
                 "note": "Setting suara & latihan utk Pelayanan 20 Des"
+            },
+            {
+                "name": "Rapat Panitia Masa Raya Natal 2026",
+                "time": "17:30",
+                "time-to": "20:00",
+                "timezone": "WIB",
+                "date": "2026-12-18",
+                "weekday": "fri",
+                "type": "proposal",
+                "place": "Ruang Betlehem",
+                "representative": "Panitia",
+                "pic": "Andi David Hutabarat",
+                "status": "y",
+                "note": ""
             },
             {
                 "name": "Rapat Wilayah X",
@@ -7364,20 +7392,6 @@
                 "pic": "Kel. Pnt. Sriono Sudarso",
                 "status": "y",
                 "note": "-"
-            },
-            {
-                "name": "Pelatihan Electone Mandiri",
-                "time": "12:00",
-                "time-to": "14:00",
-                "timezone": "WIB",
-                "date": "2026-12-17",
-                "weekday": "thu",
-                "type": "proposal",
-                "place": "Gedung Gereja",
-                "representative": "Komisi Musik dan Liturgi",
-                "pic": "Erin",
-                "status": "w",
-                "note": ""
             }
         ],
         "backend": {
