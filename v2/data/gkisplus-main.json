@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6924,
-        "last-update": 1797435897,
-        "last-updated-item": "agenda",
+        "update-count": 6925,
+        "last-update": 1797469747,
+        "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -20,6 +20,13 @@
         "yt": [
             {
                 "content": [
+                    {
+                        "title": "SaRen Pagi | 17 Des 2026 | Akhir Perseteruan Yang Manis",
+                        "date": "2026-12-16",
+                        "desc": "Dibawakan oleh Ibu Natalia Arvie Sinyal",
+                        "link": "https://www.youtube.com/watch?v=xKzH_W-hkUk",
+                        "thumbnail": "https://i.ytimg.com/vi/xKzH_W-hkUk/hqdefault.jpg"
+                    },
                     {
                         "title": "SaRen Pagi | 16 Des 2026 | Allah Peduli",
                         "date": "2026-12-15",
@@ -222,13 +229,6 @@
                         "desc": "Dibawakan oleh Sdr. Melvern Kenny Cahyadi",
                         "link": "https://www.youtube.com/watch?v=QPq_djmQY9Q",
                         "thumbnail": "https://i.ytimg.com/vi/QPq_djmQY9Q/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 6 Nov 2026 | Bertahan dalam Kesulitan",
-                        "date": "2026-11-05",
-                        "desc": "Dibawakan oleh Ibu Prijani",
-                        "link": "https://www.youtube.com/watch?v=8yi8a7k38Xo",
-                        "thumbnail": "https://i.ytimg.com/vi/8yi8a7k38Xo/hqdefault.jpg"
                     }
                 ],
                 "last-update": "-",
