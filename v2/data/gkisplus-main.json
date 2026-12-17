@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6929,
-        "last-update": 1797527785,
-        "last-updated-item": "agenda",
+        "update-count": 6930,
+        "last-update": 1797540658,
+        "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -20,6 +20,13 @@
         "yt": [
             {
                 "content": [
+                    {
+                        "title": "SaRen Pagi | 18 Des 2026 | S'mua Baik",
+                        "date": "2026-12-17",
+                        "desc": "Dibawakan oleh Ibu Abrilomi Puspitasari",
+                        "link": "https://www.youtube.com/watch?v=vvUvEc1Dkfk",
+                        "thumbnail": "https://i.ytimg.com/vi/vvUvEc1Dkfk/hqdefault.jpg"
+                    },
                     {
                         "title": "SaRen Pagi | 17 Des 2026 | Akhir Perseteruan Yang Manis",
                         "date": "2026-12-16",
@@ -222,13 +229,6 @@
                         "desc": "Dibawakan oleh Sdri. Ester Juliawati",
                         "link": "https://www.youtube.com/watch?v=WWWr6dE8TUA",
                         "thumbnail": "https://i.ytimg.com/vi/WWWr6dE8TUA/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 7 Nov 2026 | Iman Mewujud Dalam Ibadah Yang Bermakna",
-                        "date": "2026-11-07",
-                        "desc": "Dibawakan oleh Sdr. Melvern Kenny Cahyadi",
-                        "link": "https://www.youtube.com/watch?v=QPq_djmQY9Q",
-                        "thumbnail": "https://i.ytimg.com/vi/QPq_djmQY9Q/hqdefault.jpg"
                     }
                 ],
                 "last-update": "-",
