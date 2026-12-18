@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6932,
-        "last-update": 1797588938,
-        "last-updated-item": "agenda",
+        "update-count": 6933,
+        "last-update": 1797627139,
+        "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -20,6 +20,13 @@
         "yt": [
             {
                 "content": [
+                    {
+                        "title": "SaRen Pagi | 19 Des 2026 | Harapan Untuk Hari Esok Menghasilkan Kekuatan Untuk Hari Ini",
+                        "date": "2026-12-18",
+                        "desc": "Dibawakan oleh Bapak I Made Satya Arnawa",
+                        "link": "https://www.youtube.com/watch?v=DwSFJohSi_c",
+                        "thumbnail": "https://i.ytimg.com/vi/DwSFJohSi_c/hqdefault.jpg"
+                    },
                     {
                         "title": "SaRen Pagi | 18 Des 2026 | S'mua Baik",
                         "date": "2026-12-17",
@@ -222,13 +229,6 @@
                         "desc": "Dibawakan oleh Pdt. Em. Iman Santoso",
                         "link": "https://www.youtube.com/watch?v=pmfexCIsUyI",
                         "thumbnail": "https://i.ytimg.com/vi/pmfexCIsUyI/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 9 Nov 2026 | Memancarkan Iman Sejati di Hidup Kita",
-                        "date": "2026-11-08",
-                        "desc": "Dibawakan oleh Sdri. Ester Juliawati",
-                        "link": "https://www.youtube.com/watch?v=WWWr6dE8TUA",
-                        "thumbnail": "https://i.ytimg.com/vi/WWWr6dE8TUA/hqdefault.jpg"
                     }
                 ],
                 "last-update": "-",
