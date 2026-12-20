@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6941,
-        "last-update": 1797789650,
+        "update-count": 6942,
+        "last-update": 1797807289,
         "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -20,6 +20,13 @@
         "yt": [
             {
                 "content": [
+                    {
+                        "title": "SaRen Pagi | 21 Des 2026 | Dia Tidak Pernah Meninggalkan Kita",
+                        "date": "2026-12-20",
+                        "desc": "Dibawakan oleh Pdt. Helen Ruth Manurung",
+                        "link": "https://www.youtube.com/watch?v=y74tOVb9kt4",
+                        "thumbnail": "https://i.ytimg.com/vi/y74tOVb9kt4/hqdefault.jpg"
+                    },
                     {
                         "title": "SaRen Pagi | 19 Des 2026 | Harapan Untuk Hari Esok Menghasilkan Kekuatan Untuk Hari Ini",
                         "date": "2026-12-18",
@@ -222,13 +229,6 @@
                         "desc": "Dibawakan oleh Ibu Agnes Novita",
                         "link": "https://www.youtube.com/watch?v=dEAh6N0caMM",
                         "thumbnail": "https://i.ytimg.com/vi/dEAh6N0caMM/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 10 Nov 2026 | Nama Baik",
-                        "date": "2026-11-08",
-                        "desc": "Dibawakan oleh Pdt. Em. Iman Santoso",
-                        "link": "https://www.youtube.com/watch?v=pmfexCIsUyI",
-                        "thumbnail": "https://i.ytimg.com/vi/pmfexCIsUyI/hqdefault.jpg"
                     }
                 ],
                 "last-update": "-",
