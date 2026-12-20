@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6939,
-        "last-update": 1797759507,
+        "update-count": 6940,
+        "last-update": 1797780637,
         "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -7488,6 +7488,34 @@
                 "weekday": "mon",
                 "type": "proposal",
                 "place": "Ruang Studio",
+                "representative": "Komisi Remaja",
+                "pic": "Nareswari",
+                "status": "w",
+                "note": ""
+            },
+            {
+                "name": "Latihan menari buat perayaaan natal",
+                "time": "09:00",
+                "time-to": "10:00",
+                "timezone": "WIB",
+                "date": "2026-12-21",
+                "weekday": "mon",
+                "type": "proposal",
+                "place": "Gedung Gereja",
+                "representative": "Komisi Anak",
+                "pic": "Wurjayanti",
+                "status": "w",
+                "note": ""
+            },
+            {
+                "name": "Latihan Petugas Ibadah Natal KR",
+                "time": "12:00",
+                "time-to": "14:00",
+                "timezone": "WIB",
+                "date": "2026-12-23",
+                "weekday": "wed",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2)",
                 "representative": "Komisi Remaja",
                 "pic": "Nareswari",
                 "status": "w",
