@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 106,
-        "last-update": 1797679650,
+        "update-count": 107,
+        "last-update": 1797876490,
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -35841,6 +35841,51 @@
                             "id": "1w3spuJQui2P7-po8JcCCp0hn4vrii1-y",
                             "name": "IMG_3363.JPG",
                             "date": "2026-12-19"
+                        }
+                    ]
+                },
+                {
+                    "folder_id": "1c9C29tFNqPM1lghzus2o8L3sasyN-HQX",
+                    "last_update": "2026-12-21",
+                    "featured_photo_id": "1q_tJkDhb_8kJYwEnbLVk1UH8DquRSVPf",
+                    "story": "Foto-foto dokumentasi Ibadah Minggu Adven IV [MRN 2026] yang dilaksanakan pada 20 Desember 2026.",
+                    "title": "Ibadah Minggu Adven IV [MRN 2026]",
+                    "event_date": "2026.12.20",
+                    "photos": [
+                        {
+                            "id": "1iwQDufBq_CihHN1NOlLu9rXFsteU6LoG",
+                            "name": "IMG_0160.JPG",
+                            "date": "2026-12-21"
+                        },
+                        {
+                            "id": "10_4w2RKXLH6uG9he93tBj_moJDtypCeb",
+                            "name": "IMG_0217.JPG",
+                            "date": "2026-12-21"
+                        },
+                        {
+                            "id": "1l0Z8WL53flWZ_CrzVyJwjDRRKhAANph6",
+                            "name": "IMG_0173.JPG",
+                            "date": "2026-12-21"
+                        },
+                        {
+                            "id": "1156yd_N5umGYH8jIuIqWw4dSQbVqXw4I",
+                            "name": "IMG_0206.JPG",
+                            "date": "2026-12-21"
+                        },
+                        {
+                            "id": "1-bjml3GfESDVlLlK05Pn55fuBhVZk3Du",
+                            "name": "IMG_0164.JPG",
+                            "date": "2026-12-21"
+                        },
+                        {
+                            "id": "1jk3CgYlnZr3OrRAQUd8VL_27Zq3-UeZ5",
+                            "name": "IMG_0163.JPG",
+                            "date": "2026-12-21"
+                        },
+                        {
+                            "id": "1lbvWID3xk7nk-r0spJXsl_uTOgsa1FfB",
+                            "name": "IMG_0165.JPG",
+                            "date": "2026-12-21"
                         }
                     ]
                 }
