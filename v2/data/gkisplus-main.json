@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6944,
-        "last-update": 1797824530,
+        "update-count": 6945,
+        "last-update": 1797852450,
         "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -6333,7 +6333,7 @@
             },
             {
                 "name": "Latihan Drama ",
-                "time": "18:30",
+                "time": "17:00",
                 "time-to": "21:00",
                 "timezone": "WIB",
                 "date": "2026-12-21",
@@ -6385,6 +6385,20 @@
                 "representative": "Komisi Anak",
                 "pic": "Wurjayanti",
                 "status": "w",
+                "note": ""
+            },
+            {
+                "name": "Latihan Drama Part 1",
+                "time": "17:00",
+                "time-to": "18:30",
+                "timezone": "WIB",
+                "date": "2026-12-21",
+                "weekday": "mon",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "Lainnya",
+                "pic": "Alia Katharina ",
+                "status": "y",
                 "note": ""
             },
             {
