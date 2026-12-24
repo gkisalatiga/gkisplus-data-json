@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6948,
-        "last-update": 1798060115,
+        "update-count": 6949,
+        "last-update": 1798099766,
         "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -3543,6 +3543,15 @@
                 }
             ],
             "liturgi": [
+                {
+                    "title": "Tata Ibadah Malam Natal, 24 Desember 2026",
+                    "date": "2026-12-24",
+                    "link": "https://drive.google.com/file/d/1u1W5Guto5DTYXBS87o5MnzV07x6nZhef/view",
+                    "post-page": "https://gkisalatiga.org/tata-ibadah-malam-natal-24-desember-2026/",
+                    "thumbnail": "https://drive.google.com/thumbnail?authuser=0&sz=w300&id=1u1W5Guto5DTYXBS87o5MnzV07x6nZhef",
+                    "id": "1u1W5Guto5DTYXBS87o5MnzV07x6nZhef",
+                    "size": "0.57 MB"
+                },
                 {
                     "title": "Tata Ibadah Minggu 20 Desember 2026 - Adven IV",
                     "date": "2026-12-19",
