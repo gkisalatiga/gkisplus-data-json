@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6951,
-        "last-update": 1798186533,
+        "update-count": 6952,
+        "last-update": 1798241749,
         "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -20,6 +20,13 @@
         "yt": [
             {
                 "content": [
+                    {
+                        "title": "SaRen Pagi | 26 Des 2026 | Allah Peduli, Menghendaki Pertobatan",
+                        "date": "2026-12-25",
+                        "desc": "Dibawakan oleh Pdt. Mery Kristina Rungkat",
+                        "link": "https://www.youtube.com/watch?v=X2QZrhMqM9k",
+                        "thumbnail": "https://i.ytimg.com/vi/X2QZrhMqM9k/hqdefault.jpg"
+                    },
                     {
                         "title": "SaRen Pagi | 21 Des 2026 | Dia Tidak Pernah Meninggalkan Kita",
                         "date": "2026-12-20",
@@ -222,13 +229,6 @@
                         "desc": "Dibawakan oleh Ibu Rosiana Eva Rayanti",
                         "link": "https://www.youtube.com/watch?v=6mgN2TU29qM",
                         "thumbnail": "https://i.ytimg.com/vi/6mgN2TU29qM/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 11 Nov 2026 | Merawat Bait Allah",
-                        "date": "2026-11-10",
-                        "desc": "Dibawakan oleh Ibu Agnes Novita",
-                        "link": "https://www.youtube.com/watch?v=dEAh6N0caMM",
-                        "thumbnail": "https://i.ytimg.com/vi/dEAh6N0caMM/hqdefault.jpg"
                     }
                 ],
                 "last-update": "-",
@@ -246,7 +246,7 @@
                         "date": "2026-12-24",
                         "desc": "Ibadah Natal GKI Salatiga | Jumat, 25 Desember 2026\nPukul 09.00 WIB\n\nTema : \"Natal Kita Semua\"\n\nNyanyian: \nBacaan Injil: Yohanes 1:1-14 ; Yesaya 52:7-10 ; Ibrani 1:1-12 ; Mazmur 98 \nPersembahan: Yesaya 12:2,4.\n\nPelayan Firman: Pdt. Helen Ruth Manurung \n\nKoordinator Ibadah dan Persembahan: Pnt. Henri Kristanto \nKredo dan Warta: Pnt. Santoso Adi Pribadi \nSambut Tamu: Pnt. Gita Hastuti &  Pnt. Rodiana \n\nPemandu Liturgi: Damara Laksmi Dewi \n\nPemusik: Exodus + Hita & Eva \nPNK/PMZ: Budhi P /  Elmanoel Waskito \nTim Multimedia: Budi S + Anthony, Enrico, Caitleen, Puguh + Wayan c\nDokumentasi: Seksi Pubdok Panitia MRN 2026\nFlorist: Tim Starlion\nUsher & Kolektan: Panitia Masa Raya Natal\n***\n\nIbadah ini menggunakan lagu-lagu dari sumber-sumber sebagai berikut:\nKidung Jemaat (KJ) \u00a9 Yayasan Musik Gerejawi (YAMUGER)\nKidung Keesaan (KK) \u00a9 Yayasan Musik Gerejawi (YAMUGER)\nKumpulan Lagu Ibadah Kreatif dan KKR (KLIK) \u00a9 Gereja Masehi Injili di Minahasa\nNyanyikanlah Kidung Baru (NKB) \u00a9 Badan Pengerja Majelis Sinode Gereja Kristen Indonesia (GKI)\nPelengkap Kidung Jemaat (PKJ) \u00a9 Yayasan Musik Gerejawi (YAMUGER)\n\n***\n\nMari terhubung dengan GKI Salatiga melalui media sosial:\n\u2022 WEB: https://www.gkisalatiga.org\n\u2022 FACEBOOK: https://www.facebook.com/gkisalatiga.111b\n\u2022 INSTAGRAM: https://www.instagram.com/gkisalatiga\n\nDownload aplikasi GKI Salatiga+ untuk memperoleh informasi lengkap seputar GKI Salatiga:\n\u2022 ANDROID: https://play.google.com/store/apps/details?id=org.gkisalatiga.plus\n\u2022 IOS: https://apps.apple.com/ng/app/gki-salatiga-plus/id6741834007",
                         "link": "https://www.youtube.com/watch?v=je3fTrU469g",
-                        "thumbnail": "https://i.ytimg.com/vi/je3fTrU469g/hqdefault.jpg?v=6b2d3bfc"
+                        "thumbnail": "https://i.ytimg.com/vi/je3fTrU469g/hqdefault.jpg"
                     },
                     {
                         "title": "Ibadah Malam Natal GKI Salatiga | 24 Desember 2026  | \"Aku Pastikan Jalanmu Terang\"",
