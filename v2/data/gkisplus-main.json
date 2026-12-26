@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6955,
-        "last-update": 1798295454,
-        "last-updated-item": "yt",
+        "update-count": 6956,
+        "last-update": 1798304152,
+        "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -7059,6 +7059,20 @@
                 "pic": "Kel. Pnt. Sriono Sudarso",
                 "status": "y",
                 "note": "-"
+            },
+            {
+                "name": "Latihan Petugas Natal KR",
+                "time": "12:00",
+                "time-to": "14:00",
+                "timezone": "WIB",
+                "date": "2026-12-27",
+                "weekday": "sun",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "Komisi Remaja",
+                "pic": "Nathanael",
+                "status": "w",
+                "note": ""
             }
         ],
         "backend": {
