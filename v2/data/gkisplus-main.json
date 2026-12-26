@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6952,
-        "last-update": 1798241749,
+        "update-count": 6953,
+        "last-update": 1798274135,
         "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -2426,6 +2426,15 @@
         "pdf": {
             "wj": [
                 {
+                    "title": "Warta Jemaat 27 Desember 2026",
+                    "date": "2026-12-26",
+                    "link": "https://drive.google.com/file/d/1u5rW3SmUDgJjy92TpfSm5nE_vjQcmgWD/view",
+                    "post-page": "https://gkisalatiga.org/warta-jemaat-27-desember-2026/",
+                    "thumbnail": "https://drive.google.com/thumbnail?authuser=0&sz=w300&id=1u5rW3SmUDgJjy92TpfSm5nE_vjQcmgWD",
+                    "id": "1u5rW3SmUDgJjy92TpfSm5nE_vjQcmgWD",
+                    "size": "1.66 MB"
+                },
+                {
                     "title": "Warta Jemaat 20 Desember 2026",
                     "date": "2026-12-19",
                     "link": "https://drive.google.com/file/d/1JRIsltvAaknFO1W_r3bA0FGqv4h5Yn36/view",
@@ -3543,6 +3552,24 @@
                 }
             ],
             "liturgi": [
+                {
+                    "title": "Tata Ibadah Minggu Pertama Setelah Natal, 27 Desember 2026",
+                    "date": "2026-12-26",
+                    "link": "https://drive.google.com/file/d/1_22Kfrl7eKc9S5-PX7HRKWWF6goqdrBn/view",
+                    "post-page": "http://gkisalatiga.org/tata-ibadah-minggu-pertama-setelah-natal-27-desember-2026/",
+                    "thumbnail": "https://drive.google.com/thumbnail?authuser=0&sz=w300&id=1_22Kfrl7eKc9S5-PX7HRKWWF6goqdrBn",
+                    "id": "1_22Kfrl7eKc9S5-PX7HRKWWF6goqdrBn",
+                    "size": "0.57 MB"
+                },
+                {
+                    "title": "Tata Ibadah Natal, 25 Desember 2026",
+                    "date": "2026-12-26",
+                    "link": "https://drive.google.com/file/d/1ZKEmARl3dTrR4Zr1bp4DI-BIqjWedaJV/view",
+                    "post-page": "https://gkisalatiga.org/tata-ibadah-natal-25-desember-2026/",
+                    "thumbnail": "https://drive.google.com/thumbnail?authuser=0&sz=w300&id=1ZKEmARl3dTrR4Zr1bp4DI-BIqjWedaJV",
+                    "id": "1ZKEmARl3dTrR4Zr1bp4DI-BIqjWedaJV",
+                    "size": "0.58 MB"
+                },
                 {
                     "title": "Tata Ibadah Malam Natal, 24 Desember 2026",
                     "date": "2026-12-24",
@@ -6079,11 +6106,11 @@
         ],
         "carousel": [
             {
-                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_ibadah_malam_natal.webp",
-                "title": "Ibadah Malam Natal",
+                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_ibadah_minggu.webp",
+                "title": "Ibadah Minggu Pertama Setelah Natal",
                 "type": "poster",
-                "date-created": "2026-12-24",
-                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_ibadah_malam_natal.webp",
+                "date-created": "2026-12-26",
+                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_ibadah_minggu.webp",
                 "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
                 "is_shown_ios": 1
             },
@@ -6097,74 +6124,11 @@
                 "is_shown_ios": 1
             },
             {
-                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_4.webp",
-                "title": "Natal Bersama Kota Salatiga",
-                "type": "poster",
-                "date-created": "2026-12-12",
-                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_4.webp",
-                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
-                "is_shown_ios": 1
-            },
-            {
-                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_ibadah_natal.webp",
-                "title": "Ibadah Natal",
-                "type": "poster",
-                "date-created": "2026-12-24",
-                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_ibadah_natal.webp",
-                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
-                "is_shown_ios": 1
-            },
-            {
-                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_perayaan_natal.webp",
-                "title": "Perayaan Natal",
-                "type": "poster",
-                "date-created": "2026-12-24",
-                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_perayaan_natal.webp",
-                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
-                "is_shown_ios": 1
-            },
-            {
-                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_3.webp",
-                "title": "Lomba Menyanyi Lansia",
-                "type": "poster",
-                "date-created": "2026-12-05",
-                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_3.webp",
-                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
-                "is_shown_ios": 1
-            },
-            {
                 "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_5.webp",
                 "title": "Natal Komisi Remaja",
                 "type": "poster",
                 "date-created": "2026-12-19",
                 "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_5.webp",
-                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
-                "is_shown_ios": 1
-            },
-            {
-                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_informasi_persembahan_1.webp",
-                "title": "Informasi Persembahan Natal",
-                "type": "poster",
-                "date-created": "2026-12-05",
-                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_informasi_persembahan_2.webp",
-                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
-                "is_shown_ios": 1
-            },
-            {
-                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_informasi_persembahan_1.webp",
-                "title": "Informasi Persembahan Kasih Natal",
-                "type": "poster",
-                "date-created": "2026-12-05",
-                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_informasi_persembahan_3.webp",
-                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
-                "is_shown_ios": 1
-            },
-            {
-                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_bumper_baptis_dewasa_sidi.webp",
-                "title": "Pelayanan Sakramen Baptis",
-                "type": "poster",
-                "date-created": "2026-12-19",
-                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_baptis_anak_sidi.webp",
                 "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
                 "is_shown_ios": 1
             },
