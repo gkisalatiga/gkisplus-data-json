@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6960,
-        "last-update": 1798383325,
+        "update-count": 6961,
+        "last-update": 1798405784,
         "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -20,6 +20,20 @@
         "yt": [
             {
                 "content": [
+                    {
+                        "title": "SaRen Pagi | 28 Des 2026 | Mengapa Memanjat Gunung Everest?",
+                        "date": "2026-12-27",
+                        "desc": "Dibawakan oleh Sdri. Candrarini Trista",
+                        "link": "https://www.youtube.com/watch?v=TW82AYHSZSQ",
+                        "thumbnail": "https://i.ytimg.com/vi/TW82AYHSZSQ/hqdefault.jpg"
+                    },
+                    {
+                        "title": "SaRen Pagi | 29 Des 2026 | Allah Yang Tidak Pernah Berhenti Mempedulikan Yunus",
+                        "date": "2026-12-27",
+                        "desc": "Dibawakan oleh Ibu Tyas Budi Utami",
+                        "link": "https://www.youtube.com/watch?v=3c74-O5BMmU",
+                        "thumbnail": "https://i.ytimg.com/vi/3c74-O5BMmU/hqdefault.jpg"
+                    },
                     {
                         "title": "SaRen Pagi | 26 Des 2026 | Allah Peduli, Menghendaki Pertobatan",
                         "date": "2026-12-25",
@@ -215,20 +229,6 @@
                         "desc": "Dibawakan oleh Pnt. Nadia Sitaresmi",
                         "link": "https://www.youtube.com/watch?v=SNgT5yuMBNI",
                         "thumbnail": "https://i.ytimg.com/vi/SNgT5yuMBNI/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 13 Nov 2026 | Kesehatan Sebagai Tanggung Jawab Bersama",
-                        "date": "2026-11-12",
-                        "desc": "Dibawakan oleh Ibu Sintarini Utomo",
-                        "link": "https://www.youtube.com/watch?v=hJfAosoaO7E",
-                        "thumbnail": "https://i.ytimg.com/vi/hJfAosoaO7E/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 12 Nov 2026 | Maukah Kita Menemani",
-                        "date": "2026-11-11",
-                        "desc": "Dibawakan oleh Ibu Rosiana Eva Rayanti",
-                        "link": "https://www.youtube.com/watch?v=6mgN2TU29qM",
-                        "thumbnail": "https://i.ytimg.com/vi/6mgN2TU29qM/hqdefault.jpg"
                     }
                 ],
                 "last-update": "-",
@@ -1713,7 +1713,7 @@
                         "date": "2026-12-27",
                         "desc": "Ibadah Peneguhan dan Pemberkatan Pernikahan\n\nSdr. Daniel Yoga Setiawan\ndengan \nSdri. Angelia Mulyani\n\nPada hari Minggu, 27 Desember 2026 pkl. 12.30 WIB di GKI Salatiga.\n\nDilayani oleh : Pdt. Helen Ruth Manurung\nMJP : Pnt. July Silooy , Pnt. Hananto Seno\nPemusik : Jenny\nPNK : Dio Adhara\nTata Suara: I Made Satya\nOBS : Budi\nPPT : Susan\nKamerawan : Iwandy , Bobby",
                         "link": "https://www.youtube.com/watch?v=BpUg1rkqr8k",
-                        "thumbnail": "https://i.ytimg.com/vi/BpUg1rkqr8k/hqdefault.jpg?v=6b30940c"
+                        "thumbnail": "https://i.ytimg.com/vi/BpUg1rkqr8k/hqdefault.jpg"
                     },
                     {
                         "title": "IBADAH PENEGUHAN DAN PEMBERKATAN NIKAH | Eric & Hana | 24 Oktober 2026",
