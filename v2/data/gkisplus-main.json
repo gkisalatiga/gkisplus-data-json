@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6958,
-        "last-update": 1798343844,
-        "last-updated-item": "agenda",
+        "update-count": 6959,
+        "last-update": 1798358113,
+        "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -1709,6 +1709,13 @@
             {
                 "content": [
                     {
+                        "title": "IBADAH PENEGUHAN DAN PEMBERKATAN NIKAH | Yoga & Angelia | 27 Desember 2026",
+                        "date": "2026-12-27",
+                        "desc": "Ibadah Peneguhan dan Pemberkatan Pernikahan\n\nSdr. Daniel Yoga Setiawan\ndengan \nSdri. Angelia Mulyani\n\nPada hari Minggu, 27 Desember 2026 pkl. 12.30 WIB di GKI Salatiga.\n\nDilayani oleh : Pdt. Helen Ruth Manurung\nMJP : Pnt. July Silooy , Pnt. Hananto Seno\nPemusik : Jenny\nPNK : Dio Adhara\nTata Suara: I Made Satya\nOBS : Budi\nPPT : Susan\nKamerawan : Iwandy , Bobby",
+                        "link": "https://www.youtube.com/watch?v=BpUg1rkqr8k",
+                        "thumbnail": "https://i.ytimg.com/vi/BpUg1rkqr8k/hqdefault.jpg?v=6b30940c"
+                    },
+                    {
                         "title": "IBADAH PENEGUHAN DAN PEMBERKATAN NIKAH | Eric & Hana | 24 Oktober 2026",
                         "date": "2026-10-20",
                         "desc": "Ibadah Peneguhan dan Pemberkatan Pernikahan\n\nSdr. Eric Sanjaya Darmawan (anggota GBI Narwastu Ssalatiga)\ndengan \nSdri. Hana Dwi Anindita (Anggota GKI Salatiga)\n\nPada hari Sabtu, 24 Oktober 2026 pkl. 08.00 WIB di GKI Salatiga.\n\nDilayani oleh : Pdt. Yefta Setiawan Krisgunadi\nMJP : Pnt. Johnson U. Radda, Pnt. Tuti Hemawati\nPemusik : Dinda , Jenny\nPNK : Dio Adhara\nTata Suara: Jeffry\nOBS : Samarthya\nPPT : Risti\nKamerawan : Iwandy + Derryl",
@@ -1910,13 +1917,6 @@
                         "desc": "Ibadah Peneguhan dan Pemberkatan Pernikahan \nSdr. Godfrey Juneville Leslie Nikijuluw dengan Sdri. Stevani Naresti\n\nSabtu, 7 Oktober 2023\npukul 09.00 WIB di GKI Salatiga\nDilayani oleh : Pdt. Em. Iman Santoso\nMJ yang bertugas : Pnt. Gita Hastuti, Pnt. Nadia Sitaresmi\nPemusik : Chronicles\nPNK : Eriyani, Jeffrey\nOBS : Tunggul Laras \nPPT: Joshua Abdi Gracia\nPaduan Suara: Magnificat Choir",
                         "link": "https://www.youtube.com/watch?v=ydnfYvSQZj8",
                         "thumbnail": "https://i.ytimg.com/vi/ydnfYvSQZj8/hqdefault.jpg"
-                    },
-                    {
-                        "title": "IBADAH PENEGUHAN & PEMBERKATAN PERNIKAHAN ALEXANDER & JENNIE  | 12 Agustus 2023",
-                        "date": "2023-08-09",
-                        "desc": "Ibadah Peneguhan dan Pemberkatan Pernikahan \nSdr.  Alexander Rekso Rahardjo dengan Sdri. Jennie Christina Panduwinata\n\nSabtu,12 Agustus 2023\npukul 13.00 WIB di GKI Salatiga\nDilayani oleh : Pdt. Helen Ruth Manurung\nMJ yang bertugas : Pnt. Adita Sutresno ; Pnt. Ester Juliawati\nPemusik : Jenny & Elin \u2502PNK : Jeffrey \u2502Tata Suara: Bayu Octa\u2502\nOBS : Tunggul Laras\u2502PPT : Budi Santoso \u2502Kamerawan : Iwandi & Bobby.",
-                        "link": "https://www.youtube.com/watch?v=Bq6QlVrO6Ig",
-                        "thumbnail": "https://i.ytimg.com/vi/Bq6QlVrO6Ig/hqdefault.jpg"
                     }
                 ],
                 "last-update": "-",
