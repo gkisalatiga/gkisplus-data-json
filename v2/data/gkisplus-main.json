@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6962,
-        "last-update": 1798464743,
-        "last-updated-item": "agenda",
+        "update-count": 6963,
+        "last-update": 1798492466,
+        "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -21,18 +21,18 @@
             {
                 "content": [
                     {
-                        "title": "SaRen Pagi | 28 Des 2026 | Mengapa Memanjat Gunung Everest?",
-                        "date": "2026-12-27",
-                        "desc": "Dibawakan oleh Sdri. Candrarini Trista",
-                        "link": "https://www.youtube.com/watch?v=TW82AYHSZSQ",
-                        "thumbnail": "https://i.ytimg.com/vi/TW82AYHSZSQ/hqdefault.jpg"
-                    },
-                    {
                         "title": "SaRen Pagi | 29 Des 2026 | Allah Yang Tidak Pernah Berhenti Mempedulikan Yunus",
                         "date": "2026-12-27",
                         "desc": "Dibawakan oleh Ibu Tyas Budi Utami",
                         "link": "https://www.youtube.com/watch?v=3c74-O5BMmU",
                         "thumbnail": "https://i.ytimg.com/vi/3c74-O5BMmU/hqdefault.jpg"
+                    },
+                    {
+                        "title": "SaRen Pagi | 28 Des 2026 | Mengapa Memanjat Gunung Everest?",
+                        "date": "2026-12-27",
+                        "desc": "Dibawakan oleh Sdri. Candrarini Trista",
+                        "link": "https://www.youtube.com/watch?v=TW82AYHSZSQ",
+                        "thumbnail": "https://i.ytimg.com/vi/TW82AYHSZSQ/hqdefault.jpg"
                     },
                     {
                         "title": "SaRen Pagi | 26 Des 2026 | Allah Peduli, Menghendaki Pertobatan",
