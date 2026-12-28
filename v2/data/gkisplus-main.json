@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6961,
-        "last-update": 1798405784,
-        "last-updated-item": "yt",
+        "update-count": 6962,
+        "last-update": 1798464743,
+        "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -7091,6 +7091,34 @@
                 "pic": "Kel. Pnt. Sriono Sudarso",
                 "status": "y",
                 "note": "-"
+            },
+            {
+                "name": "Rapat Panitia MRN",
+                "time": "18:00",
+                "time-to": "20:00",
+                "timezone": "WIB",
+                "date": "2026-12-29",
+                "weekday": "tue",
+                "type": "proposal",
+                "place": "Ruang Betlehem",
+                "representative": "Panitia",
+                "pic": "Pak Andi",
+                "status": "w",
+                "note": "-"
+            },
+            {
+                "name": "Latihan musik untuk ibadah perayaan Natal Salib putih & panitia MRN",
+                "time": "18:00",
+                "time-to": "20:00",
+                "timezone": "WIB",
+                "date": "2026-12-29",
+                "weekday": "tue",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "Lainnya",
+                "pic": "Ayu Lape",
+                "status": "w",
+                "note": "Teh"
             }
         ],
         "backend": {
