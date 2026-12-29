@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6964,
-        "last-update": 1798501010,
+        "update-count": 6965,
+        "last-update": 1798522822,
         "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -7119,6 +7119,34 @@
                 "pic": "Ayu Lape",
                 "status": "c",
                 "note": "Teh"
+            },
+            {
+                "name": "Persiapan Perjamuan Kudus Wil. I",
+                "time": "17:00",
+                "time-to": "18:00",
+                "timezone": "WIB",
+                "date": "2027-01-05",
+                "weekday": "tue",
+                "type": "proposal",
+                "place": "Ruang Galilea (Lantai 2)",
+                "representative": "Wilayah",
+                "pic": "Widiatmoko",
+                "status": "y",
+                "note": ""
+            },
+            {
+                "name": "Latihan Petugas Natal KR",
+                "time": "12:00",
+                "time-to": "14:00",
+                "timezone": "WIB",
+                "date": "2026-12-30",
+                "weekday": "wed",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "Komisi Remaja",
+                "pic": "Nareswari",
+                "status": "w",
+                "note": ""
             }
         ],
         "backend": {
