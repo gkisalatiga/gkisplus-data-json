@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6966,
-        "last-update": 1798605675,
+        "update-count": 6967,
+        "last-update": 1798633630,
         "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -3553,6 +3553,15 @@
             ],
             "liturgi": [
                 {
+                    "title": "Tata Ibadah Tutup Tahun, 31 Desember 2026",
+                    "date": "2026-12-30",
+                    "link": "https://drive.google.com/file/d/1w5c-v-5NKMMyciyr05o-HHglxhqTbaJ5/view",
+                    "post-page": "https://gkisalatiga.org/tata-ibadah-tutup-tahun-31-desember-2026/",
+                    "thumbnail": "https://drive.google.com/thumbnail?authuser=0&sz=w300&id=1w5c-v-5NKMMyciyr05o-HHglxhqTbaJ5",
+                    "id": "1w5c-v-5NKMMyciyr05o-HHglxhqTbaJ5",
+                    "size": "0.89 MB"
+                },
+                {
                     "title": "Tata Ibadah Minggu Pertama Setelah Natal, 27 Desember 2026",
                     "date": "2026-12-26",
                     "link": "https://drive.google.com/file/d/1_22Kfrl7eKc9S5-PX7HRKWWF6goqdrBn/view",
@@ -6106,11 +6115,38 @@
         ],
         "carousel": [
             {
-                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_ibadah_minggu.webp",
-                "title": "Ibadah Minggu Pertama Setelah Natal",
+                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_7.webp",
+                "title": "Ibadah Tutup Tahun",
                 "type": "poster",
-                "date-created": "2026-12-26",
-                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_ibadah_minggu.webp",
+                "date-created": "2026-12-30",
+                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_mrn_7.webp",
+                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
+                "is_shown_ios": 1
+            },
+            {
+                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_8.webp",
+                "title": "Radio Kita Sukacita",
+                "type": "poster",
+                "date-created": "2026-12-30",
+                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_mrn_8.webp",
+                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
+                "is_shown_ios": 1
+            },
+            {
+                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_9.webp",
+                "title": "Ibadah Awal Tahun",
+                "type": "poster",
+                "date-created": "2026-12-30",
+                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_mrn_9.webp",
+                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
+                "is_shown_ios": 1
+            },
+            {
+                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_10.webp",
+                "title": "Ibadah Minggu Epifani",
+                "type": "poster",
+                "date-created": "2026-12-30",
+                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_mrn_10.webp",
                 "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
                 "is_shown_ios": 1
             },
@@ -6129,15 +6165,6 @@
                 "type": "poster",
                 "date-created": "2026-12-19",
                 "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_5.webp",
-                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
-                "is_shown_ios": 1
-            },
-            {
-                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_ka_4.webp",
-                "title": "Sekolah Minggu 27 Desember",
-                "type": "poster",
-                "date-created": "2026-12-27",
-                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_ka_6.webp",
                 "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
                 "is_shown_ios": 1
             },
