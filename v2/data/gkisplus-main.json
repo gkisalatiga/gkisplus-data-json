@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6967,
-        "last-update": 1798633630,
+        "update-count": 6968,
+        "last-update": 1798633788,
         "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -6600,6 +6600,20 @@
                 "pic": "Gloria",
                 "status": "y",
                 "note": ""
+            },
+            {
+                "name": "Rapat MJ Bidang 3",
+                "time": "18:30",
+                "time-to": "21:30",
+                "timezone": "WIB",
+                "date": "2027-01-14",
+                "weekday": "thu",
+                "type": "proposal",
+                "place": "Ruang Konsistori",
+                "representative": "Majelis Jemaat",
+                "pic": "Pnt. Sriono Sudarso",
+                "status": "y",
+                "note": "-"
             },
             {
                 "name": "Gladi Bersih Natal SODA",
