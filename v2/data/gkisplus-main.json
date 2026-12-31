@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6972,
-        "last-update": 1798747608,
+        "update-count": 6973,
+        "last-update": 1798748926,
         "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -6156,6 +6156,15 @@
                 "type": "poster",
                 "date-created": "2026-12-19",
                 "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_5.webp",
+                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
+                "is_shown_ios": 1
+            },
+            {
+                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_11.webp",
+                "title": "Natal Komisi Pemuda",
+                "type": "poster",
+                "date-created": "2027-01-01",
+                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_11.webp",
                 "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
                 "is_shown_ios": 1
             },
