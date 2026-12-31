@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6971,
-        "last-update": 1798741068,
+        "update-count": 6972,
+        "last-update": 1798747608,
         "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -3553,6 +3553,15 @@
             ],
             "liturgi": [
                 {
+                    "title": "Tata Ibadah Awal Tahun, 1 Januari 2027",
+                    "date": "2027-01-01",
+                    "link": "https://drive.google.com/file/d/16WaQJz--TNYamZ_dKsKmwqrLWWSRrvUx/view",
+                    "post-page": "https://gkisalatiga.org/tata-ibadah-awal-tahun-1-januari-2027/",
+                    "thumbnail": "https://drive.google.com/thumbnail?authuser=0&sz=w300&id=16WaQJz--TNYamZ_dKsKmwqrLWWSRrvUx",
+                    "id": "16WaQJz--TNYamZ_dKsKmwqrLWWSRrvUx",
+                    "size": "0.57 MB"
+                },
+                {
                     "title": "Tata Ibadah Tutup Tahun, 31 Desember 2026",
                     "date": "2026-12-30",
                     "link": "https://drive.google.com/file/d/1w5c-v-5NKMMyciyr05o-HHglxhqTbaJ5/view",
@@ -6114,24 +6123,6 @@
             }
         ],
         "carousel": [
-            {
-                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_7.webp",
-                "title": "Ibadah Tutup Tahun",
-                "type": "poster",
-                "date-created": "2026-12-30",
-                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_mrn_7.webp",
-                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
-                "is_shown_ios": 1
-            },
-            {
-                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_8.webp",
-                "title": "Radio Kita Sukacita",
-                "type": "poster",
-                "date-created": "2026-12-30",
-                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_mrn_8.webp",
-                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
-                "is_shown_ios": 1
-            },
             {
                 "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_9.webp",
                 "title": "Ibadah Awal Tahun",
