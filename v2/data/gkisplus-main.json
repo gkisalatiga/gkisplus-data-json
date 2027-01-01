@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6975,
-        "last-update": 1798793905,
-        "last-updated-item": "yt",
+        "update-count": 6976,
+        "last-update": 1798811503,
+        "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -7048,6 +7048,34 @@
                 "pic": "Kel. Pnt. Sriono Sudarso",
                 "status": "y",
                 "note": "-"
+            },
+            {
+                "name": "Rapat Besar Panitia Natal KR",
+                "time": "09:00",
+                "time-to": "11:00",
+                "timezone": "WIB",
+                "date": "2027-01-03",
+                "weekday": "sun",
+                "type": "proposal",
+                "place": "Ruang Betania ( Lantai 2)",
+                "representative": "Komisi Remaja",
+                "pic": "Nareswari",
+                "status": "w",
+                "note": ""
+            },
+            {
+                "name": "Gladi persiapan Natalan Wilayah",
+                "time": "18:00",
+                "time-to": "19:30",
+                "timezone": "WIB",
+                "date": "2027-01-02",
+                "weekday": "sat",
+                "type": "proposal",
+                "place": "Ruang Kana (Lantai 2)",
+                "representative": "Wilayah",
+                "pic": "ONA PARZIS",
+                "status": "w",
+                "note": ""
             }
         ],
         "backend": {
