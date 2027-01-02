@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6978,
-        "last-update": 1798851445,
+        "update-count": 6979,
+        "last-update": 1798861663,
         "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -2426,6 +2426,15 @@
         "pdf": {
             "wj": [
                 {
+                    "title": "Warta Jemaat 3 Januari 2027",
+                    "date": "2027-01-02",
+                    "link": "https://drive.google.com/file/d/14q5wXkDpncGpQEqTO8RBj7YTcp0vdNsa/view",
+                    "post-page": "https://gkisalatiga.org/warta-jemaat-3-januari-2027/",
+                    "thumbnail": "https://drive.google.com/thumbnail?authuser=0&sz=w300&id=14q5wXkDpncGpQEqTO8RBj7YTcp0vdNsa",
+                    "id": "14q5wXkDpncGpQEqTO8RBj7YTcp0vdNsa",
+                    "size": "1.81 MB"
+                },
+                {
                     "title": "Warta Jemaat 27 Desember 2026",
                     "date": "2026-12-26",
                     "link": "https://drive.google.com/file/d/1u5rW3SmUDgJjy92TpfSm5nE_vjQcmgWD/view",
@@ -3552,6 +3561,15 @@
                 }
             ],
             "liturgi": [
+                {
+                    "title": "Tata Ibadah Minggu Epifani, 3 Januari 2027",
+                    "date": "2027-01-02",
+                    "link": "https://drive.google.com/file/d/1uI_vTZ0tOFnIkjoxMhcjs-r4IwNng9LH/view",
+                    "post-page": "https://gkisalatiga.org/tata-ibadah-minggu-epifani-3-januari-2027/",
+                    "thumbnail": "https://drive.google.com/thumbnail?authuser=0&sz=w300&id=1uI_vTZ0tOFnIkjoxMhcjs-r4IwNng9LH",
+                    "id": "1uI_vTZ0tOFnIkjoxMhcjs-r4IwNng9LH",
+                    "size": "0.61 MB"
+                },
                 {
                     "title": "Tata Ibadah Awal Tahun, 1 Januari 2027",
                     "date": "2027-01-01",
@@ -5517,7 +5535,7 @@
         "ykb": [
             {
                 "title": "Renungan Kiddy",
-                "url": "https://www.ykb-wasiat.org/kiddy",
+                "url": "https://ykb-media.org/renungan-categories/kiddy/",
                 "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/main/images-ykb/bannerykb_renungankiddy.webp",
                 "posts": [
                     {
@@ -5624,7 +5642,7 @@
             },
             {
                 "title": "Teens for Christ",
-                "url": "https://www.ykb-wasiat.org/teens-for-christ",
+                "url": "https://ykb-media.org/renungan-categories/teens-for-christ/",
                 "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/main/images-ykb/bannerykb_teensforchrist.webp",
                 "posts": [
                     {
@@ -5729,7 +5747,7 @@
             },
             {
                 "title": "Youth for Christ",
-                "url": "https://www.ykb-wasiat.org/youth-for-christ",
+                "url": "https://ykb-media.org/renungan-categories/youth-for-christ/",
                 "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/main/images-ykb/bannerykb_youthforchrist.webp",
                 "posts": [
                     {
@@ -5836,7 +5854,7 @@
             },
             {
                 "title": "Renungan Wasiat",
-                "url": "https://www.ykb-wasiat.org/wasiat",
+                "url": "https://ykb-media.org/renungan-categories/wasiat/",
                 "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/main/images-ykb/bannerykb_renunganwasiat.webp",
                 "posts": [
                     {
@@ -5943,7 +5961,7 @@
             },
             {
                 "title": "Renungan Usia Indah",
-                "url": "https://www.ykb-wasiat.org/jendela-hati",
+                "url": "https://ykb-media.org/renungan-categories/jendela-hati/",
                 "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/main/images-ykb/bannerykb_renunganusiaindah.webp",
                 "posts": [
                     {
@@ -6123,15 +6141,6 @@
             }
         ],
         "carousel": [
-            {
-                "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_9.webp",
-                "title": "Ibadah Awal Tahun",
-                "type": "poster",
-                "date-created": "2026-12-30",
-                "poster-image": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_warta_mrn_9.webp",
-                "poster-caption": "Informasi lebih lanjut dapat dilihat di poster yang tertera",
-                "is_shown_ios": 1
-            },
             {
                 "banner": "https://raw.githubusercontent.com/gkisalatiga/gkisplus-data/refs/heads/main/images-carousel/carousel_banner_mrn_10.webp",
                 "title": "Ibadah Minggu Epifani",
