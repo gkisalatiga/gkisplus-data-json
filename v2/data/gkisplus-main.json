@@ -1,8 +1,8 @@
 {
     "meta": {
-        "update-count": 6979,
-        "last-update": 1798861663,
-        "last-updated-item": "yt",
+        "update-count": 6980,
+        "last-update": 1798890896,
+        "last-updated-item": "agenda",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
     },
@@ -7083,6 +7083,34 @@
                 "place": "Ruang Kana (Lantai 2)",
                 "representative": "Wilayah",
                 "pic": "ONA PARZIS",
+                "status": "w",
+                "note": ""
+            },
+            {
+                "name": "Gladi dan dekorasi Natal KD",
+                "time": "17:00",
+                "time-to": "21:00",
+                "timezone": "WIB",
+                "date": "2027-01-07",
+                "weekday": "thu",
+                "type": "proposal",
+                "place": "Gedung Gereja",
+                "representative": "Komisi Dewasa",
+                "pic": "Alia K",
+                "status": "w",
+                "note": ""
+            },
+            {
+                "name": "Latihan Pemusik Ibadah Minggu",
+                "time": "20:00",
+                "time-to": "22:00",
+                "timezone": "WIB",
+                "date": "2027-01-08",
+                "weekday": "fri",
+                "type": "proposal",
+                "place": "Gedung Gereja",
+                "representative": "Komisi Musik dan Liturgi",
+                "pic": "Dinda Yana Charita Choeldahono",
                 "status": "w",
                 "note": ""
             }
