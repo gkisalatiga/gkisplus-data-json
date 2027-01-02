@@ -1,7 +1,7 @@
 {
     "meta": {
-        "update-count": 6977,
-        "last-update": 1798828635,
+        "update-count": 6978,
+        "last-update": 1798851445,
         "last-updated-item": "yt",
         "last-actor": "GITHUB_ACTIONS",
         "schema-version": "2.3"
@@ -20,6 +20,13 @@
         "yt": [
             {
                 "content": [
+                    {
+                        "title": "SaRen Pagi | 2 Jan 2027 | Tuhan Sedang Melakukan Hal Baru",
+                        "date": "2027-01-01",
+                        "desc": "Dibawakan oleh Pnt. Nathanael Harjono",
+                        "link": "https://www.youtube.com/watch?v=A_5oPXonRwU",
+                        "thumbnail": "https://i.ytimg.com/vi/A_5oPXonRwU/hqdefault.jpg"
+                    },
                     {
                         "title": "SaRen Pagi | 29 Des 2026 | Allah Yang Tidak Pernah Berhenti Mempedulikan Yunus",
                         "date": "2026-12-27",
@@ -222,13 +229,6 @@
                         "desc": "Dibawakan oleh Ibu Liana Poedjihastuti",
                         "link": "https://www.youtube.com/watch?v=qm7oaxdJHF4",
                         "thumbnail": "https://i.ytimg.com/vi/qm7oaxdJHF4/hqdefault.jpg"
-                    },
-                    {
-                        "title": "SaRen Pagi | 14 Nov 2026 | Tubuh Sehat, Hidup Menjadi Berkat",
-                        "date": "2026-11-13",
-                        "desc": "Dibawakan oleh Pnt. Nadia Sitaresmi",
-                        "link": "https://www.youtube.com/watch?v=SNgT5yuMBNI",
-                        "thumbnail": "https://i.ytimg.com/vi/SNgT5yuMBNI/hqdefault.jpg"
                     }
                 ],
                 "last-update": "-",
